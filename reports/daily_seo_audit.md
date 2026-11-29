@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-11-28T18:00:59.890531
-- **Pages Audited:** 37
+- **Generated:** 2026-11-29T08:01:04.734357
+- **Pages Audited:** 40
 - **Critical Issues:** 0
-- **Warnings:** 54
-- **Sitemap URLs:** 38
+- **Warnings:** 56
+- **Sitemap URLs:** 41
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -14,8 +14,10 @@
 | `school-attendance-rfid-software.html` | 67 | 146 | 1 | 1 | OK | - |
 | `school-fee-management-software.html` | 67 | 145 | 1 | 1 | OK | - |
 | `school-management-software-bihar.html` | 70 | 164 | 1 | 1 | OK | - |
+| `school-management-software-uttar-pradesh.html` | 67 | 154 | 1 | 1 | OK | - |
 | `school-management-software.html` | 62 | 145 | 1 | 1 | OK | - |
 | `blogs/best-free-school-management-software-india-myzini.html` | 118 | 264 | 1 | 1 | OK | Title length 118 (ideal 30-65); Meta description length 264 (ideal 120-160) |
+| `blogs/cbse-icse-marksheet-admit-card-generator-erp.html` | 116 | 294 | 1 | 1 | OK | Title length 116 (ideal 30-65); Meta description length 294 (ideal 120-160) |
 | `blogs/how-to-accept-online-school-fee-payments-myzini-erp.html` | 103 | 244 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 244 (ideal 120-160) |
 | `blogs/how-to-access-help-and-support-myzini-erp.html` | 124 | 271 | 1 | 1 | OK | Title length 124 (ideal 30-65); Meta description length 271 (ideal 120-160) |
 | `blogs/how-to-configure-school-settings-myzini-erp.html` | 134 | 280 | 1 | 1 | OK | Title length 134 (ideal 30-65); Meta description length 280 (ideal 120-160) |
@@ -43,4 +45,5 @@
 | `tools/attendance-percentage-calculator.html` | 68 | 141 | 1 | 1 | OK | - |
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |
 | `tools/school-fee-receipt-generator.html` | 62 | 156 | 1 | 1 | OK | - |
+| `tools/school-timetable-maker.html` | 64 | 145 | 1 | 1 | OK | - |
 | `tools/transfer-certificate-generator.html` | 72 | 135 | 1 | 1 | OK | - |

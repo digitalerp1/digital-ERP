@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T18:00:59.890531",
-  "total_pages_audited": 37,
+  "generated_at": "2026-11-29T08:01:04.734357",
+  "total_pages_audited": 40,
   "critical_issues": 0,
-  "warnings": 54,
-  "sitemap_urls": 38,
+  "warnings": 56,
+  "sitemap_urls": 41,
   "pages": [
     {
       "file": "coaching-management-software.html",
@@ -90,6 +90,17 @@
       "warnings": []
     },
     {
+      "file": "school-management-software-uttar-pradesh.html",
+      "title": "Best School Management Software in Uttar Pradesh (UP) \u2014 My Zini ERP",
+      "title_len": 67,
+      "desc_len": 154,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/school-management-software-uttar-pradesh.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
       "file": "school-management-software.html",
       "title": "Best School Management Software in India \u2014 My Zini Digital ERP",
       "title_len": 62,
@@ -112,6 +123,20 @@
       "warnings": [
         "Title length 118 (ideal 30-65)",
         "Meta description length 264 (ideal 120-160)"
+      ]
+    },
+    {
+      "file": "blogs/cbse-icse-marksheet-admit-card-generator-erp.html",
+      "title": "CBSE & ICSE Marksheet aur Admit Card Generator Software: 40 Templates & Canva-Style Designer | Hinglish Guide + Vlog",
+      "title_len": 116,
+      "desc_len": 294,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/cbse-icse-marksheet-admit-card-generator-erp.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 116 (ideal 30-65)",
+        "Meta description length 294 (ideal 120-160)"
       ]
     },
     {
@@ -478,6 +503,17 @@
       "desc_len": 156,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/tools/school-fee-receipt-generator.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "tools/school-timetable-maker.html",
+      "title": "Free School Timetable & Period Bell Schedule Maker \u2014 My Zini ERP",
+      "title_len": 64,
+      "desc_len": 145,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/tools/school-timetable-maker.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
