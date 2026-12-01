@@ -178,10 +178,14 @@ def main():
                     continue
                 media_info = None
                 if m.get("hasMedia") or m.get("type") in ("image", "document", "video", "audio", "ptt"):
-                    try:
-                        media_info = download_message_media(api_key, m)
-                    except Exception as me:
-                        media_info = {"error": str(me)}
+                    for attempt in range(4):
+                        try:
+                            media_info = download_message_media(api_key, m)
+                            break
+                        except Exception as me:
+                            media_info = {"error": str(me)}
+                            if attempt < 3:
+                                time.sleep(3)
                 print(json.dumps({
                     "event": "OWNER_AGTY_WHATSAPP_COMMAND",
                     "id": mid,
