@@ -37,6 +37,17 @@ DONE_DELEGATED_FILE = os.path.join(
     "reports",
     "delegated_calls_done.txt",
 )
+SEEN_MSGS_FILE = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    "reports",
+    "last_seen_owner_messages.txt",
+)
+INBOX_DIR = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+    "reports",
+    "whatsapp_inbox",
+)
+OWNER_CHAT_LID = "6696340586678@lid"
 OWNER_MARKERS = ("9241981083", "6696340586678")
 
 
@@ -53,6 +64,38 @@ def api_request(api_key, path, method="GET", body=None):
 def fetch_history(api_key):
     data = api_request(api_key, f"/api/sessions/{SESSION_ID}/calls/history")
     return data if isinstance(data, list) else data.get("records", data.get("items", []))
+
+
+def fetch_owner_messages(api_key, limit=10):
+    data = api_request(api_key, f"/api/sessions/{SESSION_ID}/messages/{OWNER_CHAT_LID}/history?limit={limit}")
+    return data if isinstance(data, list) else data.get("messages", data.get("items", []))
+
+
+def download_message_media(api_key, msg):
+    mid = msg.get("id")
+    if not mid:
+        return None
+    req = urllib.request.Request(
+        f"{OPENWA_URL}/api/sessions/{SESSION_ID}/messages/{OWNER_CHAT_LID}/{mid}/media",
+        headers={"X-Api-Key": api_key},
+    )
+    os.makedirs(INBOX_DIR, exist_ok=True)
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        ctype = resp.headers.get("Content-Type", "application/octet-stream").split(";")[0].strip()
+        raw = resp.read()
+        ext_map = {
+            "image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp",
+            "video/mp4": ".mp4", "application/pdf": ".pdf",
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet": ".xlsx",
+            "text/plain": ".txt", "audio/ogg": ".ogg", "audio/mpeg": ".mp3",
+        }
+        orig = msg.get("filename") or ""
+        ext = os.path.splitext(orig)[1] if orig else ext_map.get(ctype, ".bin")
+        safe_id = mid.replace("@", "_").replace(":", "_")[-24:]
+        out_path = os.path.join(INBOX_DIR, f"{safe_id}{ext}")
+        with open(out_path, "wb") as f:
+            f.write(raw)
+        return {"path": out_path, "mimeType": ctype, "sizeBytes": len(raw)}
 
 
 def is_owner_inbound(rec):
@@ -84,6 +127,22 @@ def main():
         with open(DONE_DELEGATED_FILE, "r", encoding="utf-8") as f:
             done_delegated = {line.strip() for line in f if line.strip()}
 
+    seen_msgs = set()
+    if os.path.exists(SEEN_MSGS_FILE):
+        with open(SEEN_MSGS_FILE, "r", encoding="utf-8") as f:
+            seen_msgs = {line.strip() for line in f if line.strip()}
+    else:
+        try:
+            os.makedirs(os.path.dirname(SEEN_MSGS_FILE), exist_ok=True)
+            init_msgs = fetch_owner_messages(api_key, limit=25)
+            with open(SEEN_MSGS_FILE, "w", encoding="utf-8") as f:
+                for m in init_msgs:
+                    if m.get("id"):
+                        seen_msgs.add(m["id"])
+                        f.write(m["id"] + "\n")
+        except Exception:
+            pass
+
     while True:
         try:
             if os.path.exists(TASK_QUEUE_FILE):
@@ -100,6 +159,38 @@ def main():
                                 df.write(tid + "\n")
                             print(json.dumps({"event": "LIVE_VOICE_TASK", **item}, indent=2, ensure_ascii=False))
                             return
+        except Exception:
+            pass
+
+        try:
+            for m in fetch_owner_messages(api_key, limit=10):
+                mid = m.get("id")
+                if not mid or mid in seen_msgs:
+                    continue
+                seen_msgs.add(mid)
+                os.makedirs(os.path.dirname(SEEN_MSGS_FILE), exist_ok=True)
+                with open(SEEN_MSGS_FILE, "a", encoding="utf-8") as sf:
+                    sf.write(mid + "\n")
+                if m.get("fromMe"):
+                    continue
+                text = (m.get("body") or m.get("caption") or "").strip()
+                if "@agty" not in text.lower():
+                    continue
+                media_info = None
+                if m.get("hasMedia") or m.get("type") in ("image", "document", "video", "audio", "ptt"):
+                    try:
+                        media_info = download_message_media(api_key, m)
+                    except Exception as me:
+                        media_info = {"error": str(me)}
+                print(json.dumps({
+                    "event": "OWNER_AGTY_WHATSAPP_COMMAND",
+                    "id": mid,
+                    "type": m.get("type"),
+                    "text": text,
+                    "media": media_info,
+                    "timestamp": m.get("timestamp"),
+                }, indent=2, ensure_ascii=False))
+                return
         except Exception:
             pass
 
