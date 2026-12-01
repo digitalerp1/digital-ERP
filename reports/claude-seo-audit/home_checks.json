@@ -1,0 +1,114 @@
+{
+  "url": "https://www.digitalerp.shop/",
+  "source": "url",
+  "status_code": 200,
+  "headers_available": true,
+  "facts": {
+    "title": "My Zini Digital ERP \u2014 Free School Management Software & Coaching ERP",
+    "title_length": 68,
+    "title_count": 1,
+    "meta_description": "My Zini Digital ERP is India's free school management software. Automate admissions, RFID attendance, fee collection, WhatsApp reminders & online marksheets.",
+    "meta_description_length": 157,
+    "h1": [
+      "The Ultimate Free school ERP to Digitize Your Institution"
+    ],
+    "h1_count": 1,
+    "heading_level_skips": 0,
+    "template_heading_level_skips": 0,
+    "canonical": "https://digitalerp.shop/",
+    "canonical_status": "other",
+    "canonical_note": null,
+    "meta_robots": "robots: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "x_robots_tag": null,
+    "x_robots_other_agents": [],
+    "hreflang_count": 0,
+    "lang": "en",
+    "has_doctype": true,
+    "meta_charset": "utf-8",
+    "header_charset": "utf-8",
+    "has_viewport": true,
+    "images": {
+      "total": 0,
+      "missing_alt": 0,
+      "empty_alt": 0,
+      "missing_dimensions": 0,
+      "first_image_lazy": false
+    },
+    "links": {
+      "total": 20,
+      "without_text": 0,
+      "generic_anchor": 0,
+      "http_on_https": 0
+    },
+    "mixed_content": 0,
+    "url": {
+      "length": 28,
+      "query_params": []
+    },
+    "html_bytes": 81679,
+    "dom": {
+      "nodes": 426,
+      "max_depth": 13,
+      "max_children": 42,
+      "widest_element": "div"
+    },
+    "open_graph": {
+      "og:type": "website",
+      "og:url": "https://digitalerp.shop/",
+      "og:site_name": "My Zini Digital ERP",
+      "og:title": "My Zini Digital ERP \u2014 Free All-in-One School Management Software",
+      "og:description": "Digitize your school, coaching, or institute for free with My Zini Digital ERP. 50+ tools for attendance, RFID, fees, WhatsApp reminders, exams, and portals.",
+      "og:image": "https://digitalerp.shop/icon.png"
+    },
+    "jsonld_blocks": 1,
+    "jsonld_invalid": 0,
+    "word_count": 1905,
+    "words_measured": true,
+    "title_relevance": 1.0,
+    "description_relevance": 0.78,
+    "canonical_probe": {
+      "status_code": 200,
+      "final_url": "https://www.digitalerp.shop/",
+      "redirects": 1,
+      "redirects_back_to_page": true
+    }
+  },
+  "findings": [
+    {
+      "id": "canonical-points-elsewhere",
+      "severity": "High",
+      "message": "The canonical names a URL that redirects back to this page. Search engines get contradicting signals about which URL to index.",
+      "evidence": "canonical loop: https://digitalerp.shop/ redirects back to this page, so the page and its canonical point at each other. Make the canonical name the URL that is actually served. (canonical https://..."
+    },
+    {
+      "id": "title-too-long",
+      "severity": "Medium",
+      "message": "The title is longer than 60 characters and may be truncated in results. This is a display heuristic, not a published search engine limit.",
+      "evidence": "68 characters: My Zini Digital ERP \u2014 Free School Management Software & Coaching ERP"
+    }
+  ],
+  "not_checked": [],
+  "thresholds": {
+    "title_min_chars": 30,
+    "title_max_chars": 60,
+    "meta_description_min_chars": 120,
+    "meta_description_max_chars": 160,
+    "url_max_chars": 100,
+    "html_max_bytes": 2000000,
+    "thin_content_min_words": 200,
+    "dom_max_depth": 32,
+    "dom_max_children": 60,
+    "title_relevance_min": 0.3,
+    "description_relevance_min": 0.2,
+    "relevance_min_words": 50,
+    "evidence_max_chars": 200
+  },
+  "summary": {
+    "Critical": 0,
+    "High": 1,
+    "Medium": 1,
+    "Low": 0,
+    "total": 2,
+    "checks_run": 47
+  }
+}

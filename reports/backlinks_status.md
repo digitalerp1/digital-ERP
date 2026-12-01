@@ -1,5 +1,5 @@
 # Authorised Backlinks & Citations Status Report
-- **Checked At:** 2026-11-29T18:00:21.975071
+- **Checked At:** 2026-12-01T14:00:26.327413
 - **External URLs Checked:** 14
 
 | External URL | HTTP Status | Links to `digitalerp.shop` |
@@ -14,7 +14,7 @@
 | https://sell.g2.com | 200 | NO |
 | https://www.bing.com/webmasters | 200 | NO |
 | https://www.capterra.com/vendors/sign-up | ERR (HTTPError) | UNKNOWN |
-| https://www.linkedin.com | ERR (HTTPError) | UNKNOWN |
+| https://www.linkedin.com | 200 | NO |
 | https://www.producthunt.com | ERR (HTTPError) | UNKNOWN |
 | https://www.softwaresuggest.com/vendors | 200 | NO |
 | https://www.techjockey.com/vendor | ERR (HTTPError) | UNKNOWN |
