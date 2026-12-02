@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-01T18:00:25.195914
-- **Pages Audited:** 40
+- **Generated:** 2026-12-02T06:00:50.385905
+- **Pages Audited:** 41
 - **Critical Issues:** 0
-- **Warnings:** 56
-- **Sitemap URLs:** 41
+- **Warnings:** 58
+- **Sitemap URLs:** 42
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -41,6 +41,7 @@
 | `blogs/how-to-use-school-dashboard-quick-actions-myzini-erp.html` | 103 | 247 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 247 (ideal 120-160) |
 | `blogs/how-to-use-student-management-myzini-erp.html` | 87 | 250 | 1 | 1 | OK | Title length 87 (ideal 30-65); Meta description length 250 (ideal 120-160) |
 | `blogs/index.html` | 73 | 202 | 1 | 1 | OK | Meta description length 202 (ideal 120-160) |
+| `blogs/manual-register-vs-digital-school-erp-comparison.html` | 113 | 262 | 1 | 1 | OK | Title length 113 (ideal 30-65); Meta description length 262 (ideal 120-160) |
 | `blogs/reduce-school-fee-defaulters-whatsapp-reminders.html` | 103 | 259 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 259 (ideal 120-160) |
 | `tools/attendance-percentage-calculator.html` | 68 | 141 | 1 | 1 | OK | - |
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |

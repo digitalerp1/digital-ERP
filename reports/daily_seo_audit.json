@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T18:00:25.195914",
-  "total_pages_audited": 40,
+  "generated_at": "2026-12-02T06:00:50.385905",
+  "total_pages_audited": 41,
   "critical_issues": 0,
-  "warnings": 56,
-  "sitemap_urls": 41,
+  "warnings": 58,
+  "sitemap_urls": 42,
   "pages": [
     {
       "file": "coaching-management-software.html",
@@ -458,6 +458,20 @@
       "issues": [],
       "warnings": [
         "Meta description length 202 (ideal 120-160)"
+      ]
+    },
+    {
+      "file": "blogs/manual-register-vs-digital-school-erp-comparison.html",
+      "title": "Manual Paper Register vs Digital School ERP Software: 15 Hours/Week Kaise Bachayein? | Hinglish Comparison + Vlog",
+      "title_len": 113,
+      "desc_len": 262,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/manual-register-vs-digital-school-erp-comparison.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 113 (ideal 30-65)",
+        "Meta description length 262 (ideal 120-160)"
       ]
     },
     {
