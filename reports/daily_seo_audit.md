@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-02T06:00:50.385905
-- **Pages Audited:** 41
+- **Generated:** 2026-12-02T08:01:06.451649
+- **Pages Audited:** 43
 - **Critical Issues:** 0
 - **Warnings:** 58
-- **Sitemap URLs:** 42
+- **Sitemap URLs:** 44
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -14,6 +14,7 @@
 | `school-attendance-rfid-software.html` | 67 | 146 | 1 | 1 | OK | - |
 | `school-fee-management-software.html` | 67 | 145 | 1 | 1 | OK | - |
 | `school-management-software-bihar.html` | 70 | 164 | 1 | 1 | OK | - |
+| `school-management-software-delhi.html` | 66 | 162 | 1 | 1 | OK | - |
 | `school-management-software-uttar-pradesh.html` | 67 | 154 | 1 | 1 | OK | - |
 | `school-management-software.html` | 62 | 145 | 1 | 1 | OK | - |
 | `blogs/best-free-school-management-software-india-myzini.html` | 118 | 264 | 1 | 1 | OK | Title length 118 (ideal 30-65); Meta description length 264 (ideal 120-160) |
@@ -47,4 +48,5 @@
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |
 | `tools/school-fee-receipt-generator.html` | 62 | 156 | 1 | 1 | OK | - |
 | `tools/school-timetable-maker.html` | 64 | 145 | 1 | 1 | OK | - |
+| `tools/student-id-card-maker.html` | 55 | 141 | 1 | 1 | OK | - |
 | `tools/transfer-certificate-generator.html` | 72 | 135 | 1 | 1 | OK | - |

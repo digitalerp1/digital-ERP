@@ -9,11 +9,11 @@
    - [x] Free School Fee Receipt Generator (`tools/school-fee-receipt-generator.html`)
    - [x] Transfer Certificate (TC) & Bonafide Letter Generator (`tools/transfer-certificate-generator.html`)
    - [x] School Timetable & Period Bell Schedule Maker (`tools/school-timetable-maker.html`)
-   - [ ] Student ID Card Maker Online (`tools/student-id-card-maker.html`)
+   - [x] Student ID Card Maker Online (`tools/student-id-card-maker.html`)
 2. **Programmatic Regional & Board SEO Pages:**
    - [x] School Management Software in Bihar & Patna (`school-management-software-bihar.html`)
    - [x] School Management Software in Uttar Pradesh (`school-management-software-uttar-pradesh.html`)
-   - [ ] School Management Software in Delhi NCR (`school-management-software-delhi.html`)
+   - [x] School Management Software in Delhi NCR (`school-management-software-delhi.html`)
    - [ ] CBSE & ICSE School ERP Software (`cbse-icse-school-erp-software.html`)
 3. **Conversion & Internal Linking Optimization:**
    - [ ] Cross-link every blog post to `/tools/` calculators and commercial landing pages.
@@ -27,3 +27,4 @@
 | 2026-11-27 15:05 | Launched 3 Free Interactive Tools + RSS Feed | `tools/*.html`, `rss.xml` | Deployed & Verified |
 | 2026-11-28 08:00 | Launched Free TC & Bonafide Certificate Generator | `tools/transfer-certificate-generator.html` | Deployed & Verified |
 | 2026-11-29 08:00 | Launched Free Timetable Maker & UP Regional SEO Page | `tools/school-timetable-maker.html`, `school-management-software-uttar-pradesh.html` | Deployed & Verified |
+| 2026-12-02 08:00 | Launched Student ID Card Maker & Delhi NCR SEO Page | `tools/student-id-card-maker.html`, `school-management-software-delhi.html` | Deployed & Verified |

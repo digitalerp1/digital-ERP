@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Student ID Card Maker Online — My Zini Digital ERP</title>
+  <meta name="description" content="Design and print professional student ID cards online for free. Enter school name, student details, upload photo, and print instant ID cards.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://digitalerp.shop/tools/student-id-card-maker.html">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalerp.shop/tools/student-id-card-maker.html">
+  <meta property="og:title" content="Free Student ID Card Maker Online — My Zini Digital ERP">
+  <meta property="og:description" content="Create and print student ID cards in seconds with live preview and photo upload—zero signup required.">
+  <meta property="og:image" content="https://digitalerp.shop/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free Student ID Card Maker Online",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All",
+    "url": "https://digitalerp.shop/tools/student-id-card-maker.html",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50 print:hidden">
+    <div class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-xl font-bold text-slate-900">My Zini <span class="text-blue-600">ERP</span></a>
+      <nav class="flex items-center gap-4 text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href="/blogs/" class="hover:text-blue-600">Guides</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Open School ERP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 sm:px-6 py-10 max-w-4xl">
+    <div class="text-center mb-8 print:hidden">
+      <span class="inline-block bg-indigo-100 text-indigo-700 text-xs font-bold px-3 py-1 rounded-full uppercase mb-3">Free School Card Tool</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">Free Student ID Card Maker Online</h1>
+      <p class="text-slate-600">Generate clean, printable student identity cards with photo upload and instant Print/PDF export.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3 print:hidden">
+        <input id="id-school" type="text" value="My Zini Public School" placeholder="School Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="id-name" type="text" value="Ananya Sharma" placeholder="Student Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <input id="id-class" type="text" value="Class 8-B" placeholder="Class / Section" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="id-roll" type="text" value="12" placeholder="Roll No." class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <input id="id-father" type="text" value="Rajesh Sharma" placeholder="Father's Name" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="id-phone" type="text" value="+91 9876543210" placeholder="Parent Phone" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <input id="id-blood" type="text" value="O+" placeholder="Blood Group" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="id-photo" type="file" accept="image/*" class="text-xs py-1.5">
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button onclick="updateCard()" class="flex-1 bg-blue-600 text-white font-semibold py-2.5 rounded-xl hover:bg-blue-700 text-sm">Update ID Card</button>
+          <button onclick="window.print()" class="bg-slate-800 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-slate-900 text-sm">Print / PDF</button>
+        </div>
+      </div>
+
+      <div class="flex justify-center">
+        <div class="w-72 bg-white rounded-2xl border-2 border-blue-700 shadow-lg overflow-hidden text-xs">
+          <div class="bg-blue-700 text-white text-center py-3 px-4">
+            <div id="c-school" class="font-extrabold text-sm tracking-wide">MY ZINI PUBLIC SCHOOL</div>
+            <div class="text-[11px] text-blue-100 uppercase">Student Identity Card</div>
+          </div>
+          <div class="p-4 text-center">
+            <img id="c-photo" src="/icon.png" alt="Student Photo" class="w-24 h-24 rounded-xl object-cover mx-auto border-2 border-blue-200 mb-3 bg-slate-100">
+            <div id="c-name" class="text-base font-extrabold text-slate-900">Ananya Sharma</div>
+            <div id="c-class" class="text-blue-700 font-semibold mb-3">Class 8-B &bull; Roll No. 12</div>
+            <div class="text-left space-y-1 border-t border-slate-200 pt-2.5 text-slate-700">
+              <div class="flex justify-between"><span>Father:</span><strong id="c-father">Rajesh Sharma</strong></div>
+              <div class="flex justify-between"><span>Phone:</span><strong id="c-phone">+91 9876543210</strong></div>
+              <div class="flex justify-between"><span>Blood Group:</span><strong id="c-blood">O+</strong></div>
+            </div>
+          </div>
+          <div class="bg-slate-100 text-center py-2 text-[11px] text-slate-500 border-t border-slate-200">
+            Principal Signature &bull; Valid 2026–27
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center mt-10 print:hidden">
+      <h2 class="text-xl font-bold text-slate-900 mb-2">Generate Bulk ID Cards &amp; 17+ Admit Cards in 1 Click</h2>
+      <p class="text-sm text-slate-600 mb-4">Print ID cards, RFID smart cards, progress cards, and admit cards for 1,000+ students at once inside My Zini Digital ERP.</p>
+      <a href="/blogs/how-to-use-generator-tools-myzini-erp.html" class="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 text-sm">Explore Generator Tools Hub &rarr;</a>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm mt-12 print:hidden">
+    <p>&copy; <span id="yr"></span> My Zini Digital ERP &bull; <a href="/" class="hover:text-white">Home</a> &bull; <a href="/blogs/" class="hover:text-white">Guides</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    function updateCard() {
+      document.getElementById('c-school').textContent = (document.getElementById('id-school').value || 'MY ZINI PUBLIC SCHOOL').toUpperCase();
+      document.getElementById('c-name').textContent = document.getElementById('id-name').value;
+      document.getElementById('c-class').textContent = `${document.getElementById('id-class').value} • Roll No. ${document.getElementById('id-roll').value}`;
+      document.getElementById('c-father').textContent = document.getElementById('id-father').value;
+      document.getElementById('c-phone').textContent = document.getElementById('id-phone').value;
+      document.getElementById('c-blood').textContent = document.getElementById('id-blood').value;
+    }
+    document.getElementById('id-photo').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { document.getElementById('c-photo').src = reader.result; };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html>
