@@ -87,3 +87,51 @@ With **My Zini Digital ERP**, schools and coaching institutes combine:
 - **Free 75% Attendance Percentage Calculator** (`https://digitalerp.shop/tools/attendance-percentage-calculator.html`) for CBSE/board eligibility checks
 
 Get started in minutes with just a ₹100 registration fee at https://myzini.digitalerp.shop or message **+91 9241981083** on WhatsApp for a live walkthrough.
+
+---
+
+# Fresh Syndication Pack — 2026-12-03 (02:00 PM IST)
+
+## 7. Dev.to / Hashnode Technical Article (Exam Engine, Marksheets & Data Vault)
+**Title:** Designing a Multi-Template Marksheet & Admit Card Engine for CBSE/ICSE Schools (40+ Layouts, Custom Grade Scales & JSON Backups)
+**Canonical URL:** `https://digitalerp.shop/cbse-icse-school-erp-software.html`
+**Tags:** `webdev`, `edtech`, `postgresql`, `architecture`
+
+### Body:
+Exam season is the highest-stress period for school IT teams and teachers. Different classes and boards (CBSE, ICSE, State Boards) require distinct grading rules, co-scholastic remarks, and printable admit card/marksheet layouts.
+
+Inside **My Zini Digital ERP** (`https://digitalerp.shop/cbse-icse-school-erp-software.html`), we solved this with:
+- **Configurable Exam & Grade Criteria (`/results`):** Subject-wise marks entry with real-time completion % tracking and board-specific grade scales.
+- **40 Official Marksheet Layouts + 17 Admit Card Styles (`/generator-tools`):** Print-ready bulk generation plus a Canva-style custom marksheet designer.
+- **Data Center Vault (`/data-center`):** 100% RLS-secured PostgreSQL exports (JSON/CSV/XLSX) across 8 core school datasets.
+
+Try our free [CBSE CGPA & Marks Percentage Calculator](https://digitalerp.shop/tools/cbse-cgpa-percentage-calculator.html) or read the full [Marksheet & Admit Card Generator Guide](https://digitalerp.shop/blogs/cbse-icse-marksheet-admit-card-generator-erp.html).
+
+---
+
+## 8. Medium Educational Guide (CBSE & ICSE Principals)
+**Title:** CBSE & ICSE Exam Readiness: Automating Admit Cards, Marksheets & 75% Attendance Compliance
+**Canonical URL:** `https://digitalerp.shop/blogs/cbse-icse-marksheet-admit-card-generator-erp.html`
+**Tags:** `CBSE`, `ICSE`, `School Management`, `EdTech`, `India`
+
+### Body:
+Before every half-yearly and annual exam, school offices spend days verifying 75% attendance eligibility, printing roll-number admit cards, and formatting progress reports.
+
+With [My Zini CBSE & ICSE School ERP Software](https://digitalerp.shop/cbse-icse-school-erp-software.html), principals and exam coordinators can:
+1. Check board attendance compliance instantly with the [75% Attendance Percentage Calculator](https://digitalerp.shop/tools/attendance-percentage-calculator.html) and [RFID Attendance System](https://digitalerp.shop/school-attendance-rfid-software.html).
+2. Generate 17+ admit card styles and 40+ marksheet templates in one click.
+3. Issue instant [Transfer Certificates (TC) & Bonafide Certificates](https://digitalerp.shop/tools/transfer-certificate-generator.html) and [Student ID Cards](https://digitalerp.shop/tools/student-id-card-maker.html) with zero manual formatting.
+
+---
+
+## 9. LinkedIn Post (School Owners & Exam Coordinators)
+**Title:** How CBSE & ICSE Schools Cut Exam Preparation Time from 3 Weeks to 1 Hour
+
+Still formatting admit cards, marksheets, and transfer certificates one student at a time?
+
+With **My Zini Digital ERP** (`https://digitalerp.shop/cbse-icse-school-erp-software.html`), your exam cell gets:
+- **17+ Admit Card Styles** & **40+ Official Marksheet Templates**
+- **Automated 75% Attendance & RFID Tracking**
+- **Free Online School Tools** (CGPA Calculator, TC Generator, ID Card Maker, Fee Receipt Maker) at `https://digitalerp.shop/tools/`
+
+Start with just a ₹100 registration fee at https://myzini.digitalerp.shop or message **+91 9241981083** on WhatsApp for a live demo.
