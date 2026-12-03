@@ -1,10 +1,21 @@
 {
-  "generated_at": "2026-12-02T10:00:17.434542",
-  "total_pages_audited": 43,
+  "generated_at": "2026-12-03T10:00:38.363751",
+  "total_pages_audited": 45,
   "critical_issues": 0,
   "warnings": 58,
-  "sitemap_urls": 44,
+  "sitemap_urls": 46,
   "pages": [
+    {
+      "file": "cbse-icse-school-erp-software.html",
+      "title": "CBSE & ICSE School ERP Software \u2014 My Zini Digital ERP",
+      "title_len": 53,
+      "desc_len": 165,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/cbse-icse-school-erp-software.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
     {
       "file": "coaching-management-software.html",
       "title": "Coaching Institute & Tuition Management Software \u2014 My Zini Digital ERP",
@@ -29,15 +40,14 @@
     },
     {
       "file": "indexphone.html",
-      "title": "Digital ERP",
-      "title_len": 11,
-      "desc_len": 95,
+      "title": "My Zini Digital ERP \u2014 Mobile School Management App",
+      "title_len": 50,
+      "desc_len": 154,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop",
       "json_ld_count": 0,
       "issues": [],
       "warnings": [
-        "Title length 11 (ideal 30-65)",
         "Incomplete Open Graph tags",
         "No JSON-LD structured data"
       ]
@@ -462,14 +472,12 @@
       "file": "blogs/index.html",
       "title": "My Zini Digital ERP Knowledge Base \u2014 School Management Guides & Tutorials",
       "title_len": 73,
-      "desc_len": 202,
+      "desc_len": 154,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Meta description length 202 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/manual-register-vs-digital-school-erp-comparison.html",
@@ -497,6 +505,20 @@
       "warnings": [
         "Title length 103 (ideal 30-65)",
         "Meta description length 259 (ideal 120-160)"
+      ]
+    },
+    {
+      "file": "blogs/school-parent-student-portal-login-guide.html",
+      "title": "School Student & Parent Portal Login Guide: Attendance, Fees & Results Mobile Par Kaise Dekhein? | Hinglish + Vlog",
+      "title_len": 114,
+      "desc_len": 287,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/school-parent-student-portal-login-guide.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 114 (ideal 30-65)",
+        "Meta description length 287 (ideal 120-160)"
       ]
     },
     {

@@ -1,15 +1,16 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-02T10:00:17.434542
-- **Pages Audited:** 43
+- **Generated:** 2026-12-03T10:00:38.363751
+- **Pages Audited:** 45
 - **Critical Issues:** 0
 - **Warnings:** 58
-- **Sitemap URLs:** 44
+- **Sitemap URLs:** 46
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
+| `cbse-icse-school-erp-software.html` | 53 | 165 | 1 | 1 | OK | - |
 | `coaching-management-software.html` | 70 | 136 | 1 | 1 | OK | - |
 | `index.html` | 68 | 157 | 1 | 1 | OK | - |
-| `indexphone.html` | 11 | 95 | 1 | 0 | OK | Title length 11 (ideal 30-65); Incomplete Open Graph tags; No JSON-LD structured data |
+| `indexphone.html` | 50 | 154 | 1 | 0 | OK | Incomplete Open Graph tags; No JSON-LD structured data |
 | `privacy-policy.html` | 45 | 161 | 1 | 0 | OK | Incomplete Open Graph tags; No JSON-LD structured data |
 | `school-attendance-rfid-software.html` | 67 | 146 | 1 | 1 | OK | - |
 | `school-fee-management-software.html` | 67 | 145 | 1 | 1 | OK | - |
@@ -41,9 +42,10 @@
 | `blogs/how-to-use-rfid-cards-for-students-myzini-erp.html` | 100 | 235 | 1 | 1 | OK | Title length 100 (ideal 30-65); Meta description length 235 (ideal 120-160) |
 | `blogs/how-to-use-school-dashboard-quick-actions-myzini-erp.html` | 103 | 247 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 247 (ideal 120-160) |
 | `blogs/how-to-use-student-management-myzini-erp.html` | 87 | 250 | 1 | 1 | OK | Title length 87 (ideal 30-65); Meta description length 250 (ideal 120-160) |
-| `blogs/index.html` | 73 | 202 | 1 | 1 | OK | Meta description length 202 (ideal 120-160) |
+| `blogs/index.html` | 73 | 154 | 1 | 1 | OK | - |
 | `blogs/manual-register-vs-digital-school-erp-comparison.html` | 113 | 262 | 1 | 1 | OK | Title length 113 (ideal 30-65); Meta description length 262 (ideal 120-160) |
 | `blogs/reduce-school-fee-defaulters-whatsapp-reminders.html` | 103 | 259 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 259 (ideal 120-160) |
+| `blogs/school-parent-student-portal-login-guide.html` | 114 | 287 | 1 | 1 | OK | Title length 114 (ideal 30-65); Meta description length 287 (ideal 120-160) |
 | `tools/attendance-percentage-calculator.html` | 68 | 141 | 1 | 1 | OK | - |
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |
 | `tools/school-fee-receipt-generator.html` | 62 | 156 | 1 | 1 | OK | - |
