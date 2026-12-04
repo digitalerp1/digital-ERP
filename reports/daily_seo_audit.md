@@ -1,17 +1,17 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-03T10:00:38.363751
-- **Pages Audited:** 45
+- **Generated:** 2026-12-04T10:00:37.278038
+- **Pages Audited:** 47
 - **Critical Issues:** 0
-- **Warnings:** 58
-- **Sitemap URLs:** 46
+- **Warnings:** 56
+- **Sitemap URLs:** 48
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | `cbse-icse-school-erp-software.html` | 53 | 165 | 1 | 1 | OK | - |
 | `coaching-management-software.html` | 70 | 136 | 1 | 1 | OK | - |
 | `index.html` | 68 | 157 | 1 | 1 | OK | - |
-| `indexphone.html` | 50 | 154 | 1 | 0 | OK | Incomplete Open Graph tags; No JSON-LD structured data |
-| `privacy-policy.html` | 45 | 161 | 1 | 0 | OK | Incomplete Open Graph tags; No JSON-LD structured data |
+| `indexphone.html` | 50 | 154 | 1 | 1 | OK | - |
+| `privacy-policy.html` | 45 | 161 | 1 | 1 | OK | - |
 | `school-attendance-rfid-software.html` | 67 | 146 | 1 | 1 | OK | - |
 | `school-fee-management-software.html` | 67 | 145 | 1 | 1 | OK | - |
 | `school-management-software-bihar.html` | 70 | 164 | 1 | 1 | OK | - |
@@ -20,6 +20,7 @@
 | `school-management-software.html` | 62 | 145 | 1 | 1 | OK | - |
 | `blogs/best-free-school-management-software-india-myzini.html` | 118 | 264 | 1 | 1 | OK | Title length 118 (ideal 30-65); Meta description length 264 (ideal 120-160) |
 | `blogs/cbse-icse-marksheet-admit-card-generator-erp.html` | 116 | 294 | 1 | 1 | OK | Title length 116 (ideal 30-65); Meta description length 294 (ideal 120-160) |
+| `blogs/coaching-center-batch-fee-management-erp.html` | 113 | 299 | 1 | 1 | OK | Title length 113 (ideal 30-65); Meta description length 299 (ideal 120-160) |
 | `blogs/how-to-accept-online-school-fee-payments-myzini-erp.html` | 103 | 244 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 244 (ideal 120-160) |
 | `blogs/how-to-access-help-and-support-myzini-erp.html` | 124 | 271 | 1 | 1 | OK | Title length 124 (ideal 30-65); Meta description length 271 (ideal 120-160) |
 | `blogs/how-to-configure-school-settings-myzini-erp.html` | 134 | 280 | 1 | 1 | OK | Title length 134 (ideal 30-65); Meta description length 280 (ideal 120-160) |
@@ -48,6 +49,7 @@
 | `blogs/school-parent-student-portal-login-guide.html` | 114 | 287 | 1 | 1 | OK | Title length 114 (ideal 30-65); Meta description length 287 (ideal 120-160) |
 | `tools/attendance-percentage-calculator.html` | 68 | 141 | 1 | 1 | OK | - |
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |
+| `tools/school-admit-card-maker.html` | 56 | 156 | 1 | 1 | OK | - |
 | `tools/school-fee-receipt-generator.html` | 62 | 156 | 1 | 1 | OK | - |
 | `tools/school-timetable-maker.html` | 64 | 145 | 1 | 1 | OK | - |
 | `tools/student-id-card-maker.html` | 55 | 141 | 1 | 1 | OK | - |

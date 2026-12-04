@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T10:00:38.363751",
-  "total_pages_audited": 45,
+  "generated_at": "2026-12-04T10:00:37.278038",
+  "total_pages_audited": 47,
   "critical_issues": 0,
-  "warnings": 58,
-  "sitemap_urls": 46,
+  "warnings": 56,
+  "sitemap_urls": 48,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -45,12 +45,9 @@
       "desc_len": 154,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop",
-      "json_ld_count": 0,
+      "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Incomplete Open Graph tags",
-        "No JSON-LD structured data"
-      ]
+      "warnings": []
     },
     {
       "file": "privacy-policy.html",
@@ -59,12 +56,9 @@
       "desc_len": 161,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/privacy-policy.html",
-      "json_ld_count": 0,
+      "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Incomplete Open Graph tags",
-        "No JSON-LD structured data"
-      ]
+      "warnings": []
     },
     {
       "file": "school-attendance-rfid-software.html",
@@ -158,6 +152,20 @@
       "warnings": [
         "Title length 116 (ideal 30-65)",
         "Meta description length 294 (ideal 120-160)"
+      ]
+    },
+    {
+      "file": "blogs/coaching-center-batch-fee-management-erp.html",
+      "title": "Coaching Center Batch & Fee Management ERP: Batches, Timetable & Monthly Dues Kaise Sambhalein? | Hinglish + Vlog",
+      "title_len": 113,
+      "desc_len": 299,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/coaching-center-batch-fee-management-erp.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 113 (ideal 30-65)",
+        "Meta description length 299 (ideal 120-160)"
       ]
     },
     {
@@ -539,6 +547,17 @@
       "desc_len": 148,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/tools/cbse-cgpa-percentage-calculator.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "tools/school-admit-card-maker.html",
+      "title": "Free School Admit Card & Hall Ticket Maker \u2014 My Zini ERP",
+      "title_len": 56,
+      "desc_len": 156,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/tools/school-admit-card-maker.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
