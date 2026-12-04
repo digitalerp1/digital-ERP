@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free School Admit Card &amp; Hall Ticket Maker — My Zini ERP</title>
+  <meta name="description" content="Create and print free school exam admit cards &amp; hall tickets online with student photo, roll number, exam schedule &amp; principal signature—no signup required.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://digitalerp.shop/tools/school-admit-card-maker.html">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalerp.shop/tools/school-admit-card-maker.html">
+  <meta property="og:title" content="Free School Admit Card &amp; Hall Ticket Maker — My Zini ERP">
+  <meta property="og:description" content="Free online school exam admit card &amp; hall ticket generator with photo upload and instant Print/PDF export.">
+  <meta property="og:image" content="https://digitalerp.shop/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free School Admit Card & Hall Ticket Maker",
+    "url": "https://digitalerp.shop/tools/school-admit-card-maker.html",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50 print:hidden">
+    <div class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-xl font-bold text-slate-900">My Zini <span class="text-blue-600">ERP</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href="/cbse-icse-school-erp-software.html" class="hover:text-blue-600">CBSE/ICSE ERP</a>
+        <a href="/blogs/" class="hover:text-blue-600">Guides</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Open Live ERP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 sm:px-6 py-10 max-w-4xl">
+    <div class="text-center mb-8 print:hidden">
+      <span class="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full uppercase mb-3">Free Exam Tool</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">Free School Admit Card &amp; Hall Ticket Maker</h1>
+      <p class="text-slate-600">Generate clean, printable exam admit cards with student photo, roll number, and exam timetable—ready for Print or PDF.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3 print:hidden">
+        <input id="ac-school" type="text" value="My Zini Public School" placeholder="School Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="ac-exam" type="text" value="Annual Examination 2026-27" placeholder="Exam Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="ac-name" type="text" value="Rohan Kumar" placeholder="Student Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <input id="ac-class" type="text" value="Class 10-A" placeholder="Class / Section" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="ac-roll" type="text" value="1042" placeholder="Roll Number" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <input id="ac-father" type="text" value="Suresh Kumar" placeholder="Father's Name" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="ac-photo" type="file" accept="image/*" class="text-xs py-1.5">
+        </div>
+        <textarea id="ac-schedule" rows="3" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-xs" placeholder="Exam Schedule (Subject - Date)">Mathematics - 10 Mar 2027 (09:00 AM)
+Science - 12 Mar 2027 (09:00 AM)
+English - 14 Mar 2027 (09:00 AM)</textarea>
+        <div class="flex gap-2 pt-1">
+          <button onclick="updateAdmitCard()" class="flex-1 bg-blue-600 text-white font-semibold py-2.5 rounded-xl hover:bg-blue-700 text-sm">Update Admit Card</button>
+          <button onclick="window.print()" class="bg-slate-800 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-slate-900 text-sm">Print / PDF</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border-2 border-slate-800 shadow-lg overflow-hidden text-xs">
+        <div class="bg-slate-900 text-white text-center py-3 px-4">
+          <div id="p-school" class="font-extrabold text-sm tracking-wide">MY ZINI PUBLIC SCHOOL</div>
+          <div id="p-exam" class="text-[11px] text-blue-200 uppercase mt-0.5">Annual Examination 2026-27 &bull; ADMIT CARD</div>
+        </div>
+        <div class="p-4">
+          <div class="flex justify-between gap-4 items-start mb-3">
+            <div class="space-y-1.5 flex-1">
+              <div><span class="text-slate-500">Student:</span> <strong id="p-name">Rohan Kumar</strong></div>
+              <div><span class="text-slate-500">Class:</span> <strong id="p-class">Class 10-A</strong></div>
+              <div><span class="text-slate-500">Roll No:</span> <strong id="p-roll">1042</strong></div>
+              <div><span class="text-slate-500">Father:</span> <strong id="p-father">Suresh Kumar</strong></div>
+            </div>
+            <img id="p-photo" src="/icon.png" alt="Student Photo" class="w-20 h-24 rounded-lg object-cover border border-slate-300 bg-slate-100">
+          </div>
+          <div class="border-t border-slate-200 pt-2.5">
+            <div class="font-bold text-slate-700 mb-1">Exam Schedule:</div>
+            <pre id="p-schedule" class="whitespace-pre-wrap font-sans text-slate-700 text-[11px] leading-relaxed">Mathematics - 10 Mar 2027 (09:00 AM)
+Science - 12 Mar 2027 (09:00 AM)
+English - 14 Mar 2027 (09:00 AM)</pre>
+          </div>
+        </div>
+        <div class="bg-slate-100 flex justify-between px-4 py-2.5 text-[11px] text-slate-600 border-t border-slate-200">
+          <span>Controller of Exams</span>
+          <span>Principal Signature</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center mt-10 print:hidden">
+      <h2 class="text-xl font-bold text-slate-900 mb-2">Print 17+ Admit Card Styles for All Classes in 1 Click</h2>
+      <p class="text-sm text-slate-600 mb-4">Generate bulk admit cards, 40+ marksheets, and QR fee receipts for your entire school inside My Zini Digital ERP.</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/blogs/cbse-icse-marksheet-admit-card-generator-erp.html" class="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 text-sm">See 17+ Admit Card Styles &rarr;</a>
+        <a href="/cbse-icse-school-erp-software.html" class="inline-block bg-white border border-blue-300 text-blue-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-100 text-sm">CBSE &amp; ICSE School ERP</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="inline-block bg-white border border-slate-300 text-slate-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-slate-100 text-sm">Open Live ERP Portal</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm mt-12 print:hidden">
+    <p>&copy; <span id="yr"></span> My Zini Digital ERP &bull; <a href="/" class="hover:text-white">Home</a> &bull; <a href="/blogs/" class="hover:text-white">Guides</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    function updateAdmitCard() {
+      document.getElementById('p-school').textContent = (document.getElementById('ac-school').value || 'MY ZINI PUBLIC SCHOOL').toUpperCase();
+      document.getElementById('p-exam').textContent = (document.getElementById('ac-exam').value || 'Examination') + ' • ADMIT CARD';
+      document.getElementById('p-name').textContent = document.getElementById('ac-name').value;
+      document.getElementById('p-class').textContent = document.getElementById('ac-class').value;
+      document.getElementById('p-roll').textContent = document.getElementById('ac-roll').value;
+      document.getElementById('p-father').textContent = document.getElementById('ac-father').value;
+      document.getElementById('p-schedule').textContent = document.getElementById('ac-schedule').value;
+    }
+    document.getElementById('ac-photo').addEventListener('change', (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => { document.getElementById('p-photo').src = reader.result; };
+      reader.readAsDataURL(file);
+    });
+  </script>
+</body>
+</html>
