@@ -135,3 +135,46 @@ With **My Zini Digital ERP** (`https://digitalerp.shop/cbse-icse-school-erp-soft
 - **Free Online School Tools** (CGPA Calculator, TC Generator, ID Card Maker, Fee Receipt Maker) at `https://digitalerp.shop/tools/`
 
 Start with just a ₹100 registration fee at https://myzini.digitalerp.shop or message **+91 9241981083** on WhatsApp for a live demo.
+
+---
+
+# Fresh Syndication Pack — 2026-12-04 (02:00 PM IST)
+
+## 10. Dev.to / Hashnode Technical Article (Exam Hall Tickets & RBAC Security)
+**Title:** Building a Zero-Login Printable Exam Admit Card Generator + RBAC School Security Architecture
+**Canonical URL:** `https://digitalerp.shop/tools/school-admit-card-maker.html`
+**Tags:** `webdev`, `edtech`, `security`, `javascript`
+
+### Body:
+School administrators often need quick, zero-friction utilities during exam week alongside strict role-based access control (RBAC) in their main ERP. At **My Zini Digital ERP** (`https://digitalerp.shop`), we pair:
+- **[Free School Admit Card & Hall Ticket Maker](https://digitalerp.shop/tools/school-admit-card-maker.html):** Client-side photo preview, subject timetable formatting, and Print-to-PDF export with zero server storage.
+- **[RBAC Staff Permissions & Security (/settings)](https://digitalerp.shop/blogs/how-to-configure-school-settings-myzini-erp.html):** Granular class-wise and module-wise switches in our PostgreSQL-backed cloud ERP (`v3.9.0`).
+- **[Data Center VAULT (/data-center)](https://digitalerp.shop/blogs/how-to-use-data-center-backup-export-myzini-erp.html):** 100% RLS-secured JSON/CSV/XLSX school backups.
+
+Watch the 3-minute architecture & product walkthrough: https://digitalerp.shop/videos/myzini-demo.html.
+
+---
+
+## 11. Medium Educational Guide (Coaching Institutes & Tuition Centers)
+**Title:** How Coaching Institutes & Tuition Centers Automate Batch Timetables, Test Results & Fee Dues
+**Canonical URL:** `https://digitalerp.shop/coaching-management-software.html`
+**Tags:** `Coaching`, `EdTech`, `Education`, `Productivity`, `India`
+
+### Body:
+Running a coaching center or JEE/NEET/board tuition institute means juggling multiple batches, frequent weekly tests, and installment-based fee tracking. Paper registers break down as soon as you cross 100 students.
+
+With [My Zini Coaching Management Software](https://digitalerp.shop/coaching-management-software.html), coaching founders get:
+1. **Conflict-Free Batch Scheduling:** Start free with the [School Timetable & Period Maker](https://digitalerp.shop/tools/school-timetable-maker.html).
+2. **Instant Fee Receipts & WhatsApp Dues Alerts:** Generate clean receipts via [Free School Fee Receipt Generator](https://digitalerp.shop/tools/school-fee-receipt-generator.html) or automate monthly reminders inside the ERP.
+3. **FCM Notice Board & Test Results:** Broadcast class updates and publish exam marksheets in seconds.
+
+---
+
+## 12. LinkedIn Post (School Principals & Exam Coordinators)
+**Title:** Free Exam Admit Card & Hall Ticket Maker for Indian Schools (No Signup Required)
+
+Exam season coming up? Generate clean, print-ready **Student Admit Cards / Hall Tickets** with student photo, roll number, and subject timetable in 30 seconds — completely free, with no login required:
+
+👉 https://digitalerp.shop/tools/school-admit-card-maker.html
+
+Want to print **17+ Admit Card Styles & 40+ Marksheets** for 1,000+ students in 1 click? Start with **My Zini Digital ERP** (₹100 registration fee) at https://myzini.digitalerp.shop or WhatsApp **+91 9241981083**.
