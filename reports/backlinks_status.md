@@ -1,5 +1,5 @@
 # Authorised Backlinks & Citations Status Report
-- **Checked At:** 2026-12-03T18:00:56.169274
+- **Checked At:** 2026-12-04T06:00:11.097264
 - **External URLs Checked:** 14
 
 | External URL | HTTP Status | Links to `digitalerp.shop` |
