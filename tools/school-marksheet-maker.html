@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free School Report Card &amp; Marksheet Maker — My Zini ERP</title>
+  <meta name="description" content="Create and print free school report cards &amp; marksheets online with automatic total marks, percentage, CBSE grade calculation &amp; Print/PDF export—no signup.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://digitalerp.shop/tools/school-marksheet-maker.html">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalerp.shop/tools/school-marksheet-maker.html">
+  <meta property="og:title" content="Free School Report Card &amp; Marksheet Maker — My Zini ERP">
+  <meta property="og:description" content="Free online school marksheet &amp; report card generator with auto total, percentage, grade &amp; Print/PDF export.">
+  <meta property="og:image" content="https://digitalerp.shop/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free School Report Card & Marksheet Maker",
+    "url": "https://digitalerp.shop/tools/school-marksheet-maker.html",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50 print:hidden">
+    <div class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-xl font-bold text-slate-900">My Zini <span class="text-blue-600">ERP</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href="/cbse-icse-school-erp-software.html" class="hover:text-blue-600">CBSE/ICSE ERP</a>
+        <a href="/blogs/" class="hover:text-blue-600">Guides</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Open Live ERP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 sm:px-6 py-10 max-w-4xl">
+    <div class="text-center mb-8 print:hidden">
+      <span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full uppercase mb-3">Free Result Tool</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">Free School Report Card &amp; Marksheet Maker</h1>
+      <p class="text-slate-600">Generate clean, printable student marksheets with automatic total marks, percentage, and CBSE/ICSE grade calculation.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3 print:hidden">
+        <input id="ms-school" type="text" value="My Zini Public School" placeholder="School Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="ms-exam" type="text" value="Annual Report Card 2026-27" placeholder="Exam Title" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="ms-name" type="text" value="Aarav Verma" placeholder="Student Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <input id="ms-class" type="text" value="Class 9-A" placeholder="Class / Section" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="ms-roll" type="text" value="105" placeholder="Roll No." class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        </div>
+        <div class="text-xs font-bold text-slate-700 pt-1">Subject Marks (Out of 100 each)</div>
+        <div class="grid grid-cols-2 gap-2 text-sm">
+          <label class="flex items-center justify-between border border-slate-200 rounded-lg px-3 py-1.5"><span>English</span><input id="m-eng" type="number" min="0" max="100" value="88" class="w-16 text-right font-semibold outline-none"></label>
+          <label class="flex items-center justify-between border border-slate-200 rounded-lg px-3 py-1.5"><span>Maths</span><input id="m-math" type="number" min="0" max="100" value="94" class="w-16 text-right font-semibold outline-none"></label>
+          <label class="flex items-center justify-between border border-slate-200 rounded-lg px-3 py-1.5"><span>Science</span><input id="m-sci" type="number" min="0" max="100" value="91" class="w-16 text-right font-semibold outline-none"></label>
+          <label class="flex items-center justify-between border border-slate-200 rounded-lg px-3 py-1.5"><span>Social</span><input id="m-sst" type="number" min="0" max="100" value="84" class="w-16 text-right font-semibold outline-none"></label>
+          <label class="flex items-center justify-between border border-slate-200 rounded-lg px-3 py-1.5 col-span-2"><span>Hindi / Computer</span><input id="m-hin" type="number" min="0" max="100" value="89" class="w-16 text-right font-semibold outline-none"></label>
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button onclick="updateMarksheet()" class="flex-1 bg-blue-600 text-white font-semibold py-2.5 rounded-xl hover:bg-blue-700 text-sm">Update Marksheet</button>
+          <button onclick="window.print()" class="bg-slate-800 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-slate-900 text-sm">Print / PDF</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border-2 border-slate-800 shadow-lg overflow-hidden text-xs">
+        <div class="bg-blue-800 text-white text-center py-3 px-4">
+          <div id="r-school" class="font-extrabold text-sm tracking-wide">MY ZINI PUBLIC SCHOOL</div>
+          <div id="r-exam" class="text-[11px] text-blue-100 uppercase mt-0.5">Annual Report Card 2026-27</div>
+        </div>
+        <div class="p-4">
+          <div class="grid grid-cols-2 gap-2 mb-3 pb-2 border-b border-slate-200">
+            <div><span class="text-slate-500">Student:</span> <strong id="r-name">Aarav Verma</strong></div>
+            <div><span class="text-slate-500">Class:</span> <strong id="r-class">Class 9-A</strong></div>
+            <div><span class="text-slate-500">Roll No:</span> <strong id="r-roll">105</strong></div>
+            <div><span class="text-slate-500">Result:</span> <strong id="r-status" class="text-emerald-700">PASS</strong></div>
+          </div>
+          <table class="w-full border-collapse border border-slate-300 text-left mb-3">
+            <thead class="bg-slate-100">
+              <tr>
+                <th class="border border-slate-300 p-1.5">Subject</th>
+                <th class="border border-slate-300 p-1.5 text-center">Max</th>
+                <th class="border border-slate-300 p-1.5 text-center">Obtained</th>
+                <th class="border border-slate-300 p-1.5 text-center">Grade</th>
+              </tr>
+            </thead>
+            <tbody id="r-rows"></tbody>
+          </table>
+          <div class="flex justify-between font-bold bg-slate-50 p-2.5 rounded-lg border border-slate-200">
+            <span>Total: <span id="r-total">446 / 500</span></span>
+            <span>Percentage: <span id="r-pct">89.20%</span></span>
+            <span>Grade: <span id="r-grade">A2</span></span>
+          </div>
+        </div>
+        <div class="bg-slate-100 flex justify-between px-4 py-2.5 text-[11px] text-slate-600 border-t border-slate-200">
+          <span>Class Teacher</span>
+          <span>Principal Signature</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center mt-10 print:hidden">
+      <h2 class="text-xl font-bold text-slate-900 mb-2">Generate 40+ Official Marksheet Layouts for 1,000+ Students</h2>
+      <p class="text-sm text-slate-600 mb-4">Automate exam marks entry, custom grading scales, and Canva-style marksheets inside My Zini Digital ERP.</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/blogs/cbse-icse-marksheet-admit-card-generator-erp.html" class="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 text-sm">See 40+ Marksheet Layouts &rarr;</a>
+        <a href="/cbse-icse-school-erp-software.html" class="inline-block bg-white border border-blue-300 text-blue-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-100 text-sm">CBSE &amp; ICSE School ERP</a>
+        <a href="/tools/school-admit-card-maker.html" class="inline-block bg-white border border-slate-300 text-slate-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-slate-100 text-sm">Free Admit Card Maker</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="inline-block bg-white border border-slate-300 text-slate-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-slate-100 text-sm">Open Live ERP Portal</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm mt-12 print:hidden">
+    <p>&copy; <span id="yr"></span> My Zini Digital ERP &bull; <a href="/" class="hover:text-white">Home</a> &bull; <a href="/blogs/" class="hover:text-white">Guides</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    function getGrade(n) {
+      return n >= 91 ? 'A1' : n >= 81 ? 'A2' : n >= 71 ? 'B1' : n >= 61 ? 'B2' : n >= 51 ? 'C1' : n >= 41 ? 'C2' : n >= 33 ? 'D' : 'E';
+    }
+    function updateMarksheet() {
+      document.getElementById('r-school').textContent = (document.getElementById('ms-school').value || 'MY ZINI PUBLIC SCHOOL').toUpperCase();
+      document.getElementById('r-exam').textContent = document.getElementById('ms-exam').value || 'Annual Report Card';
+      document.getElementById('r-name').textContent = document.getElementById('ms-name').value;
+      document.getElementById('r-class').textContent = document.getElementById('ms-class').value;
+      document.getElementById('r-roll').textContent = document.getElementById('ms-roll').value;
+      const subjects = [
+        ['English', parseFloat(document.getElementById('m-eng').value) || 0],
+        ['Mathematics', parseFloat(document.getElementById('m-math').value) || 0],
+        ['Science', parseFloat(document.getElementById('m-sci').value) || 0],
+        ['Social Science', parseFloat(document.getElementById('m-sst').value) || 0],
+        ['Hindi / Computer', parseFloat(document.getElementById('m-hin').value) || 0]
+      ];
+      let total = 0, pass = true;
+      document.getElementById('r-rows').innerHTML = subjects.map(([sub, val]) => {
+        const clamped = Math.max(0, Math.min(100, val));
+        total += clamped;
+        if (clamped < 33) pass = false;
+        return `<tr><td class="border border-slate-300 p-1.5 font-medium">${sub}</td><td class="border border-slate-300 p-1.5 text-center">100</td><td class="border border-slate-300 p-1.5 text-center font-semibold">${clamped}</td><td class="border border-slate-300 p-1.5 text-center">${getGrade(clamped)}</td></tr>`;
+      }).join('');
+      const pct = (total / 5).toFixed(2);
+      document.getElementById('r-total').textContent = `${total} / 500`;
+      document.getElementById('r-pct').textContent = `${pct}%`;
+      document.getElementById('r-grade').textContent = getGrade(parseFloat(pct));
+      const st = document.getElementById('r-status');
+      st.textContent = pass ? 'PASS' : 'NEEDS IMPROVEMENT';
+      st.className = pass ? 'text-emerald-700' : 'text-red-600';
+    }
+    updateMarksheet();
+  </script>
+</body>
+</html>
