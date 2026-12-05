@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T10:00:37.278038",
-  "total_pages_audited": 47,
+  "generated_at": "2026-12-05T10:00:33.230070",
+  "total_pages_audited": 49,
   "critical_issues": 0,
-  "warnings": 56,
-  "sitemap_urls": 48,
+  "warnings": 52,
+  "sitemap_urls": 50,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -128,31 +128,25 @@
     },
     {
       "file": "blogs/best-free-school-management-software-india-myzini.html",
-      "title": "Best Free & Low-Cost School Management Software in India (2026) \u2014 My Zini Digital ERP Complete Review | Hinglish Guide",
-      "title_len": 118,
-      "desc_len": 264,
+      "title": "Best Low-Cost School ERP Software in India (2026) \u2014 My Zini",
+      "title_len": 59,
+      "desc_len": 150,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/best-free-school-management-software-india-myzini.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 118 (ideal 30-65)",
-        "Meta description length 264 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/cbse-icse-marksheet-admit-card-generator-erp.html",
-      "title": "CBSE & ICSE Marksheet aur Admit Card Generator Software: 40 Templates & Canva-Style Designer | Hinglish Guide + Vlog",
-      "title_len": 116,
-      "desc_len": 294,
+      "title": "CBSE & ICSE Marksheet & Admit Card Generator \u2014 My Zini ERP",
+      "title_len": 58,
+      "desc_len": 140,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/cbse-icse-marksheet-admit-card-generator-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 116 (ideal 30-65)",
-        "Meta description length 294 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/coaching-center-batch-fee-management-erp.html",
@@ -502,18 +496,29 @@
       ]
     },
     {
+      "file": "blogs/play-school-nursery-admission-management-erp.html",
+      "title": "Play School & Nursery Admission ERP Software: Play, Nursery, LKG & UKG Admissions Kaise Manage Karein? | Hinglish + Vlog",
+      "title_len": 120,
+      "desc_len": 293,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/play-school-nursery-admission-management-erp.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 120 (ideal 30-65)",
+        "Meta description length 293 (ideal 120-160)"
+      ]
+    },
+    {
       "file": "blogs/reduce-school-fee-defaulters-whatsapp-reminders.html",
-      "title": "School Fee Defaulters ko WhatsApp Reminder Automation se 2x Fast Kaise Recover Karein? | Hinglish Guide",
-      "title_len": 103,
-      "desc_len": 259,
+      "title": "Recover School Fee Defaulters 2x Fast via WhatsApp \u2014 My Zini",
+      "title_len": 60,
+      "desc_len": 144,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/reduce-school-fee-defaulters-whatsapp-reminders.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 103 (ideal 30-65)",
-        "Meta description length 259 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/school-parent-student-portal-login-guide.html",
@@ -569,6 +574,17 @@
       "desc_len": 156,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/tools/school-fee-receipt-generator.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "tools/school-marksheet-maker.html",
+      "title": "Free School Report Card & Marksheet Maker \u2014 My Zini ERP",
+      "title_len": 55,
+      "desc_len": 154,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/tools/school-marksheet-maker.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
