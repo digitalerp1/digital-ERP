@@ -178,3 +178,43 @@ Exam season coming up? Generate clean, print-ready **Student Admit Cards / Hall 
 👉 https://digitalerp.shop/tools/school-admit-card-maker.html
 
 Want to print **17+ Admit Card Styles & 40+ Marksheets** for 1,000+ students in 1 click? Start with **My Zini Digital ERP** (₹100 registration fee) at https://myzini.digitalerp.shop or WhatsApp **+91 9241981083**.
+
+---
+
+# Fresh Syndication Pack — 2026-12-05 (02:00 PM IST)
+
+## 13. Dev.to / Hashnode Technical Article (Report Card & CBSE Grading Engine)
+**Title:** Building an Instant School Report Card & Marksheet Generator in Vanilla JS (Auto Total, Percentage & CBSE Grades)
+**Canonical URL:** `https://digitalerp.shop/tools/school-marksheet-maker.html`
+**Tags:** `webdev`, `edtech`, `javascript`, `opensource`
+
+### Body:
+Teachers often spend entire weekends typing marks into Word templates and manually checking CBSE grade bands (`A1`–`E`). As part of the free browser utilities suite at **My Zini Digital ERP** (`https://digitalerp.shop`), we built a zero-login **[Free School Report Card & Marksheet Maker](https://digitalerp.shop/tools/school-marksheet-maker.html)** that computes subject grades, totals, percentages, and Pass/Fail status live in the browser and exports cleanly via `@media print`.
+
+For schools needing bulk marksheets across 27+ classes, read our deep-dive on [Exam Results & Marksheets (/results)](https://digitalerp.shop/blogs/how-to-publish-exam-results-myzini-erp.html) and [CBSE & ICSE School ERP Software](https://digitalerp.shop/cbse-icse-school-erp-software.html).
+
+---
+
+## 14. Medium Educational Guide (Transport, Hostel & Staff Payroll)
+**Title:** Unified School Transport Fleet, Hostel Billing & Staff Payroll: Eliminating Spreadsheet Chaos
+**Canonical URL:** `https://digitalerp.shop/school-management-software.html`
+**Tags:** `Education`, `EdTech`, `School Administration`, `SaaS`, `India`
+
+### Body:
+Tuition fees are only half of a school's financial operations. Transport van routes, driver salaries, hostel room/bed allocation, and teacher late/absent fine rules are usually tracked in disconnected notebooks.
+
+Inside **My Zini Digital ERP** (`https://digitalerp.shop/school-management-software.html`), all three connect directly to the unified fee & finance ledger:
+1. **[School Transport & Fleet Management (/transport)](https://digitalerp.shop/blogs/how-to-manage-school-transport-routes-myzini-erp.html):** Driver Aadhar/DL records, van routes, and 3 salary schemes.
+2. **[School Hostel & Unified Fee Ledger (/hostel)](https://digitalerp.shop/blogs/how-to-manage-school-hostel-myzini-erp.html):** Room/bed allocation synced with student & family fee dues.
+3. **[Staff Management & Payroll (/staff)](https://digitalerp.shop/blogs/how-to-manage-staff-and-salaries-myzini-erp.html):** Daily absent/late fine sync with RFID staff attendance.
+
+---
+
+## 15. LinkedIn Post (School Principals & Exam Coordinators)
+**Title:** Free School Report Card & Marksheet Maker Online (No Login Required)
+
+Need a clean student marksheet right away? Enter subject marks and get instant **Total, Percentage, CBSE Grade (`A1`–`E`), and Print/PDF export** for free:
+
+👉 https://digitalerp.shop/tools/school-marksheet-maker.html
+
+Ready to automate **40+ Official Marksheet Layouts, 17+ Admit Card Styles, RFID Attendance & WhatsApp Fee Reminders** for your entire school? Start at https://myzini.digitalerp.shop (₹100 registration fee) or WhatsApp **+91 9241981083**.
