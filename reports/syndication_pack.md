@@ -218,3 +218,48 @@ Need a clean student marksheet right away? Enter subject marks and get instant *
 👉 https://digitalerp.shop/tools/school-marksheet-maker.html
 
 Ready to automate **40+ Official Marksheet Layouts, 17+ Admit Card Styles, RFID Attendance & WhatsApp Fee Reminders** for your entire school? Start at https://myzini.digitalerp.shop (₹100 registration fee) or WhatsApp **+91 9241981083**.
+
+---
+
+# Fresh Syndication Pack — 2026-12-06 (02:00 PM IST)
+
+## 16. Dev.to / Hashnode Technical Article (Family Ledgers & Digital Leave Desk)
+**Title:** Modeling Sibling Family Fee Ledgers & Digital Leave Approval Workflows in a Multi-Tenant School ERP
+**Canonical URL:** `https://digitalerp.shop/blogs/how-to-use-family-management-myzini-erp.html`
+**Tags:** `webdev`, `edtech`, `database`, `saas`
+
+### Body:
+In Indian schools, parents frequently have two or three children enrolled in different classes—sharing sibling concessions, transport routes, and advance payments. Modeling fees strictly per-student leads to fragmented reminders and manual reconciliation.
+
+Inside **My Zini Digital ERP** (`https://digitalerp.shop`), we built:
+- **[Family Fee Management (/family-management)](https://digitalerp.shop/blogs/how-to-use-family-management-myzini-erp.html):** Aggregates academic, previous-year, transport, hostel, and advance balances per family and sends consolidated WhatsApp statements.
+- **[Leave Forms DESK (/leave-management)](https://digitalerp.shop/blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html):** Digital leave applications with attachment proof, applicant signature, and Approve/Reject/Reset workflows.
+
+Explore all 25+ modules and free tools at https://digitalerp.shop/tools/.
+
+---
+
+## 17. Medium Educational Guide (Rajasthan Schools & Kota Coaching Hubs)
+**Title:** How RBSE, CBSE & Coaching Institutes in Rajasthan (Jaipur, Kota, Jodhpur) Digitize Admissions & Hostel Fees
+**Canonical URL:** `https://digitalerp.shop/school-management-software-rajasthan.html`
+**Tags:** `Rajasthan`, `EdTech`, `Coaching`, `School Management`, `India`
+
+### Body:
+From K–12 RBSE and CBSE schools in Jaipur, Jodhpur, and Udaipur to residential coaching institutes in Kota, managing student hostels, RFID attendance, and monthly fee installments manually costs dozens of staff hours every week.
+
+With [My Zini School Management Software in Rajasthan](https://digitalerp.shop/school-management-software-rajasthan.html), institutions get:
+1. **RFID Entry/Exit Attendance + WhatsApp Parent Alerts** (`https://digitalerp.shop/school-attendance-rfid-software.html`)
+2. **Coaching Batch Timetables & Test Results** (`https://digitalerp.shop/coaching-management-software.html`)
+3. **Free Zero-Login Utilities:** [Marksheet Maker](https://digitalerp.shop/tools/school-marksheet-maker.html), [Admit Card Maker](https://digitalerp.shop/tools/school-admit-card-maker.html), and [TC Generator](https://digitalerp.shop/tools/transfer-certificate-generator.html).
+
+---
+
+## 18. LinkedIn Post (Rajasthan Principals & Coaching Directors)
+**Title:** Digital School & Coaching ERP for Rajasthan (Jaipur, Kota, Jodhpur, Udaipur)
+
+Running an RBSE/CBSE school or coaching center in Rajasthan? Automate:
+- **RFID Smart Card Attendance** & instant parent WhatsApp alerts
+- **Hostel Room/Bed & Sibling Fee Ledgers**
+- **17+ Admit Card Styles & 40+ Official Marksheet Templates**
+
+Try our free school tools at https://digitalerp.shop/tools/ or launch your institution's live ERP (₹100 registration fee) at https://digitalerp.shop/school-management-software-rajasthan.html | WhatsApp: **+91 9241981083**.
