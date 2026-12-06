@@ -12,12 +12,14 @@
    - [x] Student ID Card Maker Online (`tools/student-id-card-maker.html`)
    - [x] School Admit Card & Hall Ticket Maker (`tools/school-admit-card-maker.html`)
    - [x] School Report Card & Marksheet Maker (`tools/school-marksheet-maker.html`)
+   - [ ] School Leaving & Character Certificate Maker (`tools/character-certificate-generator.html`)
 2. **Programmatic Regional & Board SEO Pages:**
    - [x] School Management Software in Bihar & Patna (`school-management-software-bihar.html`)
    - [x] School Management Software in Uttar Pradesh (`school-management-software-uttar-pradesh.html`)
    - [x] School Management Software in Delhi NCR (`school-management-software-delhi.html`)
    - [x] CBSE & ICSE School ERP Software (`cbse-icse-school-erp-software.html`)
-   - [ ] School Management Software in Rajasthan (`school-management-software-rajasthan.html`)
+   - [x] School Management Software in Rajasthan (`school-management-software-rajasthan.html`)
+   - [ ] School Management Software in Madhya Pradesh (`school-management-software-madhya-pradesh.html`)
 3. **Conversion & Internal Linking Optimization:**
    - [ ] Cross-link every blog post to `/tools/` calculators and commercial landing pages.
    - [ ] Regenerate `rss.xml` and `sitemap.xml` after every new page.
@@ -34,3 +36,4 @@
 | 2026-12-03 08:00 | Launched CBSE & ICSE Board SEO Page + Synced Sitemap | `cbse-icse-school-erp-software.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
 | 2026-12-04 08:00 | Launched Free School Admit Card & Hall Ticket Maker | `tools/school-admit-card-maker.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
 | 2026-12-05 08:00 | Launched Free School Report Card & Marksheet Maker | `tools/school-marksheet-maker.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
+| 2026-12-06 08:00 | Launched Rajasthan Regional SEO Page + Synced Sitemap | `school-management-software-rajasthan.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
