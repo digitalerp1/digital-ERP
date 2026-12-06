@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T10:00:33.230070",
-  "total_pages_audited": 49,
+  "generated_at": "2026-12-06T10:00:30.329407",
+  "total_pages_audited": 51,
   "critical_issues": 0,
-  "warnings": 52,
-  "sitemap_urls": 50,
+  "warnings": 48,
+  "sitemap_urls": 52,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -105,6 +105,17 @@
       "warnings": []
     },
     {
+      "file": "school-management-software-rajasthan.html",
+      "title": "Best School Management Software in Rajasthan \u2014 My Zini Digital ERP",
+      "title_len": 66,
+      "desc_len": 167,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/school-management-software-rajasthan.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
       "file": "school-management-software-uttar-pradesh.html",
       "title": "Best School Management Software in Uttar Pradesh (UP) \u2014 My Zini ERP",
       "title_len": 67,
@@ -150,31 +161,25 @@
     },
     {
       "file": "blogs/coaching-center-batch-fee-management-erp.html",
-      "title": "Coaching Center Batch & Fee Management ERP: Batches, Timetable & Monthly Dues Kaise Sambhalein? | Hinglish + Vlog",
-      "title_len": 113,
-      "desc_len": 299,
+      "title": "Coaching Batch, Timetable & Fee ERP Guide \u2014 My Zini ERP",
+      "title_len": 55,
+      "desc_len": 143,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/coaching-center-batch-fee-management-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 113 (ideal 30-65)",
-        "Meta description length 299 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-accept-online-school-fee-payments-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Payments & Shortcuts Hub (Cashier Terminal) Kaise Use Karein? | Hinglish Guide",
-      "title_len": 103,
-      "desc_len": 244,
+      "title": "School Payments & Cashier Terminal Guide \u2014 My Zini ERP",
+      "title_len": 54,
+      "desc_len": 136,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-accept-online-school-fee-payments-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 103 (ideal 30-65)",
-        "Meta description length 244 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-access-help-and-support-myzini-erp.html",
@@ -234,17 +239,14 @@
     },
     {
       "file": "blogs/how-to-manage-fee-collection-finance-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Fee Collection aur Finance Management Kaise Use Karein? | Hinglish Guide",
-      "title_len": 97,
-      "desc_len": 231,
+      "title": "School Fee Collection & Finance Command Center \u2014 My Zini ERP",
+      "title_len": 60,
+      "desc_len": 138,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-fee-collection-finance-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 97 (ideal 30-65)",
-        "Meta description length 231 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-school-hostel-myzini-erp.html",
@@ -519,6 +521,20 @@
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
+    },
+    {
+      "file": "blogs/school-management-software-bihar-patna-myzini.html",
+      "title": "Best School Management Software in Bihar & Patna (2026) \u2014 My Zini Digital ERP Complete Guide | Hinglish + Vlog",
+      "title_len": 110,
+      "desc_len": 316,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/school-management-software-bihar-patna-myzini.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 110 (ideal 30-65)",
+        "Meta description length 316 (ideal 120-160)"
+      ]
     },
     {
       "file": "blogs/school-parent-student-portal-login-guide.html",
