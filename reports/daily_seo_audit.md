@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-06T10:00:30.329407
-- **Pages Audited:** 51
+- **Generated:** 2026-12-07T10:00:25.019953
+- **Pages Audited:** 53
 - **Critical Issues:** 0
-- **Warnings:** 48
-- **Sitemap URLs:** 52
+- **Warnings:** 44
+- **Sitemap URLs:** 54
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -23,9 +23,9 @@
 | `blogs/cbse-icse-marksheet-admit-card-generator-erp.html` | 58 | 140 | 1 | 1 | OK | - |
 | `blogs/coaching-center-batch-fee-management-erp.html` | 55 | 143 | 1 | 1 | OK | - |
 | `blogs/how-to-accept-online-school-fee-payments-myzini-erp.html` | 54 | 136 | 1 | 1 | OK | - |
-| `blogs/how-to-access-help-and-support-myzini-erp.html` | 124 | 271 | 1 | 1 | OK | Title length 124 (ideal 30-65); Meta description length 271 (ideal 120-160) |
-| `blogs/how-to-configure-school-settings-myzini-erp.html` | 134 | 280 | 1 | 1 | OK | Title length 134 (ideal 30-65); Meta description length 280 (ideal 120-160) |
-| `blogs/how-to-create-and-manage-classes-myzini-erp.html` | 94 | 237 | 1 | 1 | OK | Title length 94 (ideal 30-65); Meta description length 237 (ideal 120-160) |
+| `blogs/how-to-access-help-and-support-myzini-erp.html` | 52 | 148 | 1 | 1 | OK | - |
+| `blogs/how-to-configure-school-settings-myzini-erp.html` | 58 | 153 | 1 | 1 | OK | - |
+| `blogs/how-to-create-and-manage-classes-myzini-erp.html` | 58 | 152 | 1 | 1 | OK | - |
 | `blogs/how-to-create-school-announcements-notices-myzini-erp.html` | 101 | 222 | 1 | 1 | OK | Title length 101 (ideal 30-65); Meta description length 222 (ideal 120-160) |
 | `blogs/how-to-manage-fee-collection-finance-myzini-erp.html` | 60 | 138 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-school-hostel-myzini-erp.html` | 103 | 221 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 221 (ideal 120-160) |
@@ -49,9 +49,11 @@
 | `blogs/play-school-nursery-admission-management-erp.html` | 120 | 293 | 1 | 1 | OK | Title length 120 (ideal 30-65); Meta description length 293 (ideal 120-160) |
 | `blogs/reduce-school-fee-defaulters-whatsapp-reminders.html` | 60 | 144 | 1 | 1 | OK | - |
 | `blogs/school-management-software-bihar-patna-myzini.html` | 110 | 316 | 1 | 1 | OK | Title length 110 (ideal 30-65); Meta description length 316 (ideal 120-160) |
+| `blogs/school-management-software-uttar-pradesh-delhi.html` | 102 | 303 | 1 | 1 | OK | Title length 102 (ideal 30-65); Meta description length 303 (ideal 120-160) |
 | `blogs/school-parent-student-portal-login-guide.html` | 114 | 287 | 1 | 1 | OK | Title length 114 (ideal 30-65); Meta description length 287 (ideal 120-160) |
 | `tools/attendance-percentage-calculator.html` | 68 | 141 | 1 | 1 | OK | - |
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |
+| `tools/character-certificate-generator.html` | 57 | 155 | 1 | 1 | OK | - |
 | `tools/school-admit-card-maker.html` | 56 | 156 | 1 | 1 | OK | - |
 | `tools/school-fee-receipt-generator.html` | 62 | 156 | 1 | 1 | OK | - |
 | `tools/school-marksheet-maker.html` | 55 | 154 | 1 | 1 | OK | - |

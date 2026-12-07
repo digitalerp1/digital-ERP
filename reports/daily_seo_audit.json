@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-06T10:00:30.329407",
-  "total_pages_audited": 51,
+  "generated_at": "2026-12-07T10:00:25.019953",
+  "total_pages_audited": 53,
   "critical_issues": 0,
-  "warnings": 48,
-  "sitemap_urls": 52,
+  "warnings": 44,
+  "sitemap_urls": 54,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -183,45 +183,36 @@
     },
     {
       "file": "blogs/how-to-access-help-and-support-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Built-in How to Use Guide, 7-Step Setup Roadmap aur Live Support Kaise Use Karein? | Hinglish Guide",
-      "title_len": 124,
-      "desc_len": 271,
+      "title": "How to Use My Zini ERP: 7-Step Setup & Support Guide",
+      "title_len": 52,
+      "desc_len": 148,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-access-help-and-support-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 124 (ideal 30-65)",
-        "Meta description length 271 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-configure-school-settings-myzini-erp.html",
-      "title": "My Zini Digital ERP mein System Settings, Staff Permissions (RBAC), Display Mode aur Security Kaise Configure Karein? | Hinglish Guide",
-      "title_len": 134,
-      "desc_len": 280,
+      "title": "School ERP Settings, RBAC Permissions & Security \u2014 My Zini",
+      "title_len": 58,
+      "desc_len": 153,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-configure-school-settings-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 134 (ideal 30-65)",
-        "Meta description length 280 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-create-and-manage-classes-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Classes, Subjects aur Timetable Kaise Manage Karein? | Hinglish Guide",
-      "title_len": 94,
-      "desc_len": 237,
+      "title": "Manage School Classes, Subjects & Timetables \u2014 My Zini ERP",
+      "title_len": 58,
+      "desc_len": 152,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-create-and-manage-classes-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 94 (ideal 30-65)",
-        "Meta description length 237 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-create-school-announcements-notices-myzini-erp.html",
@@ -537,6 +528,20 @@
       ]
     },
     {
+      "file": "blogs/school-management-software-uttar-pradesh-delhi.html",
+      "title": "School Management Software in Uttar Pradesh & Delhi NCR (2026) \u2014 My Zini Digital ERP | Hinglish + Vlog",
+      "title_len": 102,
+      "desc_len": 303,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/school-management-software-uttar-pradesh-delhi.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 102 (ideal 30-65)",
+        "Meta description length 303 (ideal 120-160)"
+      ]
+    },
+    {
       "file": "blogs/school-parent-student-portal-login-guide.html",
       "title": "School Student & Parent Portal Login Guide: Attendance, Fees & Results Mobile Par Kaise Dekhein? | Hinglish + Vlog",
       "title_len": 114,
@@ -568,6 +573,17 @@
       "desc_len": 148,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/tools/cbse-cgpa-percentage-calculator.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "tools/character-certificate-generator.html",
+      "title": "Free School Character Certificate Generator \u2014 My Zini ERP",
+      "title_len": 57,
+      "desc_len": 155,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/tools/character-certificate-generator.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
