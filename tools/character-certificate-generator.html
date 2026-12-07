@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free School Character Certificate Generator — My Zini ERP</title>
+  <meta name="description" content="Generate and print free official school Character &amp; Leaving Certificates online with student details, conduct remarks &amp; Print/PDF export—no login required.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://digitalerp.shop/tools/character-certificate-generator.html">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalerp.shop/tools/character-certificate-generator.html">
+  <meta property="og:title" content="Free School Character Certificate Generator — My Zini ERP">
+  <meta property="og:description" content="Free online school character &amp; conduct certificate maker with instant Print/PDF export.">
+  <meta property="og:image" content="https://digitalerp.shop/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free School Character Certificate Generator",
+    "url": "https://digitalerp.shop/tools/character-certificate-generator.html",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50 print:hidden">
+    <div class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-xl font-bold text-slate-900">My Zini <span class="text-blue-600">ERP</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href="/school-management-software.html" class="hover:text-blue-600">School ERP</a>
+        <a href="/blogs/" class="hover:text-blue-600">Guides</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Open Live ERP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 sm:px-6 py-10 max-w-4xl">
+    <div class="text-center mb-8 print:hidden">
+      <span class="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full uppercase mb-3">Free Certificate Tool</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">Free School Character Certificate Generator</h1>
+      <p class="text-slate-600">Create clean, printable Character &amp; School Leaving Certificates in seconds—ready for Print or PDF.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3 print:hidden">
+        <input id="cc-school" type="text" value="My Zini Public School" placeholder="School Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <input id="cc-ref" type="text" value="CC/2026-27/108" placeholder="Certificate Ref No." class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <input id="cc-session" type="text" value="2025-26" placeholder="Session" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        </div>
+        <input id="cc-name" type="text" value="Priya Singh" placeholder="Student Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="cc-father" type="text" value="Manoj Singh" placeholder="Father's Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <input id="cc-class" type="text" value="Class 12-A" placeholder="Class Passed / Studied" class="px-3 py-2 rounded-lg border border-slate-300 text-sm">
+          <select id="cc-conduct" class="px-3 py-2 rounded-lg border border-slate-300 text-sm bg-white">
+            <option value="Good and Exemplary">Good and Exemplary</option>
+            <option value="Very Good">Very Good</option>
+            <option value="Good">Good</option>
+          </select>
+        </div>
+        <div class="flex gap-2 pt-2">
+          <button onclick="updateCert()" class="flex-1 bg-blue-600 text-white font-semibold py-2.5 rounded-xl hover:bg-blue-700 text-sm">Update Certificate</button>
+          <button onclick="window.print()" class="bg-slate-800 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-slate-900 text-sm">Print / PDF</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border-4 border-double border-slate-800 shadow-lg p-6 text-sm leading-relaxed">
+        <div class="text-center border-b border-slate-300 pb-3 mb-4">
+          <div id="o-school" class="font-extrabold text-lg text-slate-900 tracking-wide">MY ZINI PUBLIC SCHOOL</div>
+          <div class="text-xs font-bold uppercase tracking-widest text-blue-700 mt-1">Character &amp; Conduct Certificate</div>
+        </div>
+        <div class="flex justify-between text-xs text-slate-500 mb-4">
+          <span>Ref No: <strong id="o-ref" class="text-slate-800">CC/2026-27/108</strong></span>
+          <span>Date: <strong id="o-date" class="text-slate-800"></strong></span>
+        </div>
+        <p class="text-slate-700 text-justify mb-6">
+          This is to certify that <strong id="o-name">Priya Singh</strong>, son/daughter of Shri <strong id="o-father">Manoj Singh</strong>, was a bonafide student of <strong id="o-class">Class 12-A</strong> in this institution during the academic session <strong id="o-session">2025-26</strong>. To the best of my knowledge, he/she bears a <strong id="o-conduct">Good and Exemplary</strong> moral character and conduct. We wish him/her every success in future endeavors.
+        </p>
+        <div class="flex justify-between pt-6 text-xs text-slate-600 border-t border-slate-200">
+          <span>School Seal</span>
+          <span class="font-semibold text-slate-800">Principal Signature</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center mt-10 print:hidden">
+      <h2 class="text-xl font-bold text-slate-900 mb-2">Generate Bulk TC, Bonafide &amp; Character Certificates in 1 Click</h2>
+      <p class="text-sm text-slate-600 mb-4">Issue official certificates, 17+ admit card styles, and 40+ marksheets automatically inside My Zini Digital ERP.</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/blogs/how-to-use-generator-tools-myzini-erp.html" class="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 text-sm">Explore Generator Tools Hub &rarr;</a>
+        <a href="/tools/transfer-certificate-generator.html" class="inline-block bg-white border border-blue-300 text-blue-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-100 text-sm">Free TC &amp; Bonafide Maker</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="inline-block bg-white border border-slate-300 text-slate-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-slate-100 text-sm">Open Live ERP Portal</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm mt-12 print:hidden">
+    <p>&copy; <span id="yr"></span> My Zini Digital ERP &bull; <a href="/" class="hover:text-white">Home</a> &bull; <a href="/blogs/" class="hover:text-white">Guides</a></p>
+  </footer>
+
+  <script>
+    const now = new Date();
+    document.getElementById('yr').textContent = now.getFullYear();
+    document.getElementById('o-date').textContent = now.toLocaleDateString('en-IN');
+    function updateCert() {
+      document.getElementById('o-school').textContent = (document.getElementById('cc-school').value || 'MY ZINI PUBLIC SCHOOL').toUpperCase();
+      document.getElementById('o-ref').textContent = document.getElementById('cc-ref').value;
+      document.getElementById('o-session').textContent = document.getElementById('cc-session').value;
+      document.getElementById('o-name').textContent = document.getElementById('cc-name').value;
+      document.getElementById('o-father').textContent = document.getElementById('cc-father').value;
+      document.getElementById('o-class').textContent = document.getElementById('cc-class').value;
+      document.getElementById('o-conduct').textContent = document.getElementById('cc-conduct').value;
+    }
+  </script>
+</body>
+</html>
