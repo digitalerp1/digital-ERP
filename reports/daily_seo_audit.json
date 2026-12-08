@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T10:00:25.019953",
-  "total_pages_audited": 53,
+  "generated_at": "2026-12-08T10:00:28.241092",
+  "total_pages_audited": 55,
   "critical_issues": 0,
-  "warnings": 44,
-  "sitemap_urls": 54,
+  "warnings": 40,
+  "sitemap_urls": 56,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -100,6 +100,17 @@
       "desc_len": 162,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/school-management-software-delhi.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "school-management-software-madhya-pradesh.html",
+      "title": "Best School Management Software in Madhya Pradesh \u2014 My Zini ERP",
+      "title_len": 63,
+      "desc_len": 164,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/school-management-software-madhya-pradesh.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
@@ -216,17 +227,14 @@
     },
     {
       "file": "blogs/how-to-create-school-announcements-notices-myzini-erp.html",
-      "title": "My Zini Digital ERP mein School Announcements aur FCM Notice Board Kaise Use Karein? | Hinglish Guide",
-      "title_len": 101,
-      "desc_len": 222,
+      "title": "School Announcements & FCM Notice Board \u2014 My Zini ERP",
+      "title_len": 53,
+      "desc_len": 154,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-create-school-announcements-notices-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 101 (ideal 30-65)",
-        "Meta description length 222 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-fee-collection-finance-myzini-erp.html",
@@ -241,17 +249,14 @@
     },
     {
       "file": "blogs/how-to-manage-school-hostel-myzini-erp.html",
-      "title": "My Zini Digital ERP mein School Hostel Management aur Hostel Fees Kaise Manage Karein? | Hinglish Guide",
-      "title_len": 103,
-      "desc_len": 221,
+      "title": "School Hostel Management & Fee Ledger \u2014 My Zini ERP",
+      "title_len": 51,
+      "desc_len": 145,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-school-hostel-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 103 (ideal 30-65)",
-        "Meta description length 221 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-school-profile-myzini-erp.html",
@@ -269,17 +274,14 @@
     },
     {
       "file": "blogs/how-to-manage-school-transport-routes-myzini-erp.html",
-      "title": "My Zini Digital ERP mein School Transport, Bus Routes aur Drivers Kaise Manage Karein? | Hinglish Guide",
-      "title_len": 103,
-      "desc_len": 259,
+      "title": "School Transport, Bus Routes & Driver ERP \u2014 My Zini ERP",
+      "title_len": 55,
+      "desc_len": 137,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-school-transport-routes-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 103 (ideal 30-65)",
-        "Meta description length 259 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-staff-and-salaries-myzini-erp.html",
@@ -512,6 +514,20 @@
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
+    },
+    {
+      "file": "blogs/school-accounting-profit-loss-expense-erp.html",
+      "title": "School Accounting, Profit & Loss & Tally/CA Export Software (2026) \u2014 My Zini Digital ERP | Hinglish + Vlog",
+      "title_len": 106,
+      "desc_len": 299,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/blogs/school-accounting-profit-loss-expense-erp.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": [
+        "Title length 106 (ideal 30-65)",
+        "Meta description length 299 (ideal 120-160)"
+      ]
     },
     {
       "file": "blogs/school-management-software-bihar-patna-myzini.html",

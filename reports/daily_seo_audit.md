@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-07T10:00:25.019953
-- **Pages Audited:** 53
+- **Generated:** 2026-12-08T10:00:28.241092
+- **Pages Audited:** 55
 - **Critical Issues:** 0
-- **Warnings:** 44
-- **Sitemap URLs:** 54
+- **Warnings:** 40
+- **Sitemap URLs:** 56
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -16,6 +16,7 @@
 | `school-fee-management-software.html` | 67 | 145 | 1 | 1 | OK | - |
 | `school-management-software-bihar.html` | 70 | 164 | 1 | 1 | OK | - |
 | `school-management-software-delhi.html` | 66 | 162 | 1 | 1 | OK | - |
+| `school-management-software-madhya-pradesh.html` | 63 | 164 | 1 | 1 | OK | - |
 | `school-management-software-rajasthan.html` | 66 | 167 | 1 | 1 | OK | - |
 | `school-management-software-uttar-pradesh.html` | 67 | 154 | 1 | 1 | OK | - |
 | `school-management-software.html` | 62 | 145 | 1 | 1 | OK | - |
@@ -26,11 +27,11 @@
 | `blogs/how-to-access-help-and-support-myzini-erp.html` | 52 | 148 | 1 | 1 | OK | - |
 | `blogs/how-to-configure-school-settings-myzini-erp.html` | 58 | 153 | 1 | 1 | OK | - |
 | `blogs/how-to-create-and-manage-classes-myzini-erp.html` | 58 | 152 | 1 | 1 | OK | - |
-| `blogs/how-to-create-school-announcements-notices-myzini-erp.html` | 101 | 222 | 1 | 1 | OK | Title length 101 (ideal 30-65); Meta description length 222 (ideal 120-160) |
+| `blogs/how-to-create-school-announcements-notices-myzini-erp.html` | 53 | 154 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-fee-collection-finance-myzini-erp.html` | 60 | 138 | 1 | 1 | OK | - |
-| `blogs/how-to-manage-school-hostel-myzini-erp.html` | 103 | 221 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 221 (ideal 120-160) |
+| `blogs/how-to-manage-school-hostel-myzini-erp.html` | 51 | 145 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-school-profile-myzini-erp.html` | 106 | 286 | 1 | 1 | OK | Title length 106 (ideal 30-65); Meta description length 286 (ideal 120-160) |
-| `blogs/how-to-manage-school-transport-routes-myzini-erp.html` | 103 | 259 | 1 | 1 | OK | Title length 103 (ideal 30-65); Meta description length 259 (ideal 120-160) |
+| `blogs/how-to-manage-school-transport-routes-myzini-erp.html` | 55 | 137 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-staff-and-salaries-myzini-erp.html` | 96 | 242 | 1 | 1 | OK | Title length 96 (ideal 30-65); Meta description length 242 (ideal 120-160) |
 | `blogs/how-to-manage-staff-attendance-myzini-erp.html` | 124 | 276 | 1 | 1 | OK | Title length 124 (ideal 30-65); Meta description length 276 (ideal 120-160) |
 | `blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html` | 100 | 242 | 1 | 1 | OK | Title length 100 (ideal 30-65); Meta description length 242 (ideal 120-160) |
@@ -48,6 +49,7 @@
 | `blogs/manual-register-vs-digital-school-erp-comparison.html` | 113 | 262 | 1 | 1 | OK | Title length 113 (ideal 30-65); Meta description length 262 (ideal 120-160) |
 | `blogs/play-school-nursery-admission-management-erp.html` | 120 | 293 | 1 | 1 | OK | Title length 120 (ideal 30-65); Meta description length 293 (ideal 120-160) |
 | `blogs/reduce-school-fee-defaulters-whatsapp-reminders.html` | 60 | 144 | 1 | 1 | OK | - |
+| `blogs/school-accounting-profit-loss-expense-erp.html` | 106 | 299 | 1 | 1 | OK | Title length 106 (ideal 30-65); Meta description length 299 (ideal 120-160) |
 | `blogs/school-management-software-bihar-patna-myzini.html` | 110 | 316 | 1 | 1 | OK | Title length 110 (ideal 30-65); Meta description length 316 (ideal 120-160) |
 | `blogs/school-management-software-uttar-pradesh-delhi.html` | 102 | 303 | 1 | 1 | OK | Title length 102 (ideal 30-65); Meta description length 303 (ideal 120-160) |
 | `blogs/school-parent-student-portal-login-guide.html` | 114 | 287 | 1 | 1 | OK | Title length 114 (ideal 30-65); Meta description length 287 (ideal 120-160) |
