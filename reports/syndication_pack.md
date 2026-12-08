@@ -305,3 +305,43 @@ Issuing student Character Certificates or Transfer Certificates this week? Gener
 👉 **TC & Bonafide Generator:** https://digitalerp.shop/tools/transfer-certificate-generator.html
 
 Need bulk certificate generation, **40+ Marksheets, 17+ Admit Cards, RFID Attendance & WhatsApp Fee Reminders**? Start at https://myzini.digitalerp.shop (₹100 registration fee) or WhatsApp **+91 9241981083**.
+
+---
+
+# Fresh Syndication Pack — 2026-12-08 (02:00 PM IST)
+
+## 22. Dev.to / Hashnode Technical Article (GPS Geofence, Digital Khata & Portals)
+**Title:** Implementing Campus GPS Geofencing, School Expense Digital Khata & Role-Based Parent Portals
+**Canonical URL:** `https://digitalerp.shop/blogs/how-to-manage-school-profile-myzini-erp.html`
+**Tags:** `webdev`, `edtech`, `saas`, `javascript`
+
+### Body:
+Modern school ERPs go beyond student attendance and fee receipts—school owners need campus location verification, real-time expense P&L tracking, and dedicated parent/student portals. Inside **My Zini Digital ERP** (`https://digitalerp.shop`), we unified:
+- **[School Profile & GPS Geofence (/profile)](https://digitalerp.shop/blogs/how-to-manage-school-profile-myzini-erp.html):** Official roster, board codes, campus GPS geofence coordinates, and subscription management.
+- **[School Expenses & Digital Khata (/expenses)](https://digitalerp.shop/blogs/how-to-record-and-track-school-expenses-myzini-erp.html):** Live KPIs (Total, This Month, Today's Spend, Avg Transaction) with 9 quick presets and date/category filters.
+- **[Student & Parent Portal Login Guide](https://digitalerp.shop/blogs/school-parent-student-portal-login-guide.html):** Dedicated portal access for attendance, fee history, and exam marksheets.
+
+---
+
+## 23. Medium Educational Guide (Madhya Pradesh Schools)
+**Title:** How MPBSE, CBSE & ICSE Schools in Madhya Pradesh (Bhopal, Indore, Gwalior, Jabalpur) Digitize Operations
+**Canonical URL:** `https://digitalerp.shop/school-management-software-madhya-pradesh.html`
+**Tags:** `Madhya Pradesh`, `EdTech`, `School Management`, `CBSE`, `India`
+
+### Body:
+Schools across Bhopal, Indore, Gwalior, Jabalpur, and Ujjain are moving away from paper registers to cloud-first ERP workflows. With [My Zini School Management Software in Madhya Pradesh](https://digitalerp.shop/school-management-software-madhya-pradesh.html), principals get:
+1. **RFID Smart Card Attendance + Parent WhatsApp Alerts** (`https://digitalerp.shop/school-attendance-rfid-software.html`)
+2. **Automated Fee Dues Radar & Sibling Ledgers** (`https://digitalerp.shop/school-fee-management-software.html`)
+3. **8 Free Zero-Login School Tools:** [Marksheet Maker](https://digitalerp.shop/tools/school-marksheet-maker.html), [Admit Card Maker](https://digitalerp.shop/tools/school-admit-card-maker.html), [Character Certificate Generator](https://digitalerp.shop/tools/character-certificate-generator.html), and more at `https://digitalerp.shop/tools/`.
+
+---
+
+## 24. LinkedIn Post (Madhya Pradesh Principals & School Founders)
+**Title:** Cloud School ERP for Madhya Pradesh (Bhopal, Indore, Gwalior, Jabalpur, Ujjain)
+
+Running an MPBSE, CBSE, or ICSE school in Madhya Pradesh? Digitize your entire campus in minutes for a **₹100 registration fee**:
+- **RFID Attendance** with instant WhatsApp parent alerts
+- **40+ Official Marksheets & 17+ Admit Card Styles**
+- **8 Free Online School Tools** (Marksheet, Admit Card, ID Card, TC & Character Certificate Makers)
+
+Explore: https://digitalerp.shop/school-management-software-madhya-pradesh.html | Live ERP: https://myzini.digitalerp.shop | WhatsApp: **+91 9241981083**.
