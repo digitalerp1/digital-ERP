@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-08T10:00:28.241092
-- **Pages Audited:** 55
+- **Generated:** 2026-12-09T10:00:32.182184
+- **Pages Audited:** 56
 - **Critical Issues:** 0
-- **Warnings:** 40
-- **Sitemap URLs:** 56
+- **Warnings:** 34
+- **Sitemap URLs:** 57
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -30,10 +30,10 @@
 | `blogs/how-to-create-school-announcements-notices-myzini-erp.html` | 53 | 154 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-fee-collection-finance-myzini-erp.html` | 60 | 138 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-school-hostel-myzini-erp.html` | 51 | 145 | 1 | 1 | OK | - |
-| `blogs/how-to-manage-school-profile-myzini-erp.html` | 106 | 286 | 1 | 1 | OK | Title length 106 (ideal 30-65); Meta description length 286 (ideal 120-160) |
+| `blogs/how-to-manage-school-profile-myzini-erp.html` | 52 | 144 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-school-transport-routes-myzini-erp.html` | 55 | 137 | 1 | 1 | OK | - |
-| `blogs/how-to-manage-staff-and-salaries-myzini-erp.html` | 96 | 242 | 1 | 1 | OK | Title length 96 (ideal 30-65); Meta description length 242 (ideal 120-160) |
-| `blogs/how-to-manage-staff-attendance-myzini-erp.html` | 124 | 276 | 1 | 1 | OK | Title length 124 (ideal 30-65); Meta description length 276 (ideal 120-160) |
+| `blogs/how-to-manage-staff-and-salaries-myzini-erp.html` | 54 | 142 | 1 | 1 | OK | - |
+| `blogs/how-to-manage-staff-attendance-myzini-erp.html` | 54 | 147 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html` | 100 | 242 | 1 | 1 | OK | Title length 100 (ideal 30-65); Meta description length 242 (ideal 120-160) |
 | `blogs/how-to-publish-exam-results-myzini-erp.html` | 91 | 216 | 1 | 1 | OK | Title length 91 (ideal 30-65); Meta description length 216 (ideal 120-160) |
 | `blogs/how-to-record-and-track-school-expenses-myzini-erp.html` | 95 | 234 | 1 | 1 | OK | Title length 95 (ideal 30-65); Meta description length 234 (ideal 120-160) |
@@ -57,6 +57,7 @@
 | `tools/cbse-cgpa-percentage-calculator.html` | 66 | 148 | 1 | 1 | OK | - |
 | `tools/character-certificate-generator.html` | 57 | 155 | 1 | 1 | OK | - |
 | `tools/school-admit-card-maker.html` | 56 | 156 | 1 | 1 | OK | - |
+| `tools/school-fee-planner.html` | 61 | 153 | 1 | 1 | OK | - |
 | `tools/school-fee-receipt-generator.html` | 62 | 156 | 1 | 1 | OK | - |
 | `tools/school-marksheet-maker.html` | 55 | 154 | 1 | 1 | OK | - |
 | `tools/school-timetable-maker.html` | 64 | 145 | 1 | 1 | OK | - |

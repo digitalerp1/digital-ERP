@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T10:00:28.241092",
-  "total_pages_audited": 55,
+  "generated_at": "2026-12-09T10:00:32.182184",
+  "total_pages_audited": 56,
   "critical_issues": 0,
-  "warnings": 40,
-  "sitemap_urls": 56,
+  "warnings": 34,
+  "sitemap_urls": 57,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -260,17 +260,14 @@
     },
     {
       "file": "blogs/how-to-manage-school-profile-myzini-erp.html",
-      "title": "My Zini Digital ERP mein My Profile, GPS Geofence aur School Account Kaise Manage Karein? | Hinglish Guide",
-      "title_len": 106,
-      "desc_len": 286,
+      "title": "School Profile, GPS Geofence & Account \u2014 My Zini ERP",
+      "title_len": 52,
+      "desc_len": 144,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-school-profile-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 106 (ideal 30-65)",
-        "Meta description length 286 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-school-transport-routes-myzini-erp.html",
@@ -285,31 +282,25 @@
     },
     {
       "file": "blogs/how-to-manage-staff-and-salaries-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Staff Management aur Salary Tracking Kaise Use Karein? | Hinglish Guide",
-      "title_len": 96,
-      "desc_len": 242,
+      "title": "School Staff Management & Salary Payroll \u2014 My Zini ERP",
+      "title_len": 54,
+      "desc_len": 142,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-staff-and-salaries-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 96 (ideal 30-65)",
-        "Meta description length 242 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-staff-attendance-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Staff Attendance, Late Fine Automation aur Duty Audit Reports Kaise Manage Karein? | Hinglish Guide",
-      "title_len": 124,
-      "desc_len": 276,
+      "title": "Staff Attendance, Late Fine & Duty Audit \u2014 My Zini ERP",
+      "title_len": 54,
+      "desc_len": 147,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-staff-attendance-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 124 (ideal 30-65)",
-        "Meta description length 276 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html",
@@ -611,6 +602,17 @@
       "desc_len": 156,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/tools/school-admit-card-maker.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "tools/school-fee-planner.html",
+      "title": "Free School Fee Structure & Installment Planner \u2014 My Zini ERP",
+      "title_len": 61,
+      "desc_len": 153,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/tools/school-fee-planner.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
