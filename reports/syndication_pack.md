@@ -345,3 +345,43 @@ Running an MPBSE, CBSE, or ICSE school in Madhya Pradesh? Digitize your entire c
 - **8 Free Online School Tools** (Marksheet, Admit Card, ID Card, TC & Character Certificate Makers)
 
 Explore: https://digitalerp.shop/school-management-software-madhya-pradesh.html | Live ERP: https://myzini.digitalerp.shop | WhatsApp: **+91 9241981083**.
+
+---
+
+# Fresh Syndication Pack — 2026-12-09 (02:00 PM IST)
+
+## 25. Dev.to / Hashnode Technical Article (Fee Structure & Installment Planner)
+**Title:** Building a Client-Side School Fee Structure & Sibling Installment Planner in Pure HTML/JS
+**Canonical URL:** `https://digitalerp.shop/tools/school-fee-planner.html`
+**Tags:** `webdev`, `edtech`, `javascript`, `fintech`
+
+### Body:
+Before every new academic session, school admins and parents need clear visibility into annual tuition, transport charges, exam fees, sibling concessions, and monthly vs. quarterly installment schedules. At **My Zini Digital ERP** (`https://digitalerp.shop`), we launched a free, zero-login **[School Fee Structure & Installment Planner](https://digitalerp.shop/tools/school-fee-planner.html)** with instant Print/PDF export.
+
+For full school-wide fee automation—including [Fee Dues Radar (/dues-list)](https://digitalerp.shop/blogs/how-to-track-student-dues-list-myzini-erp.html), sibling family statements, and WhatsApp payment reminders—explore [School Fee Management Software](https://digitalerp.shop/school-fee-management-software.html).
+
+---
+
+## 26. Medium Educational Guide (Principal's Morning Dashboard)
+**Title:** The Principal's Morning Dashboard: Real-Time Attendance, Fee Inflow & Staff Balances in 10 Seconds
+**Canonical URL:** `https://digitalerp.shop/blogs/how-to-use-school-dashboard-quick-actions-myzini-erp.html`
+**Tags:** `Education`, `EdTech`, `School Leadership`, `SaaS`, `India`
+
+### Body:
+School owners shouldn't have to ask three different clerks for today's attendance count, cash inflow, and pending staff balances.
+
+Inside [My Zini Digital ERP](https://digitalerp.shop/school-management-software.html), the [Live Sync School Dashboard](https://digitalerp.shop/blogs/how-to-use-school-dashboard-quick-actions-myzini-erp.html) brings together:
+1. **Today's Attendance Overview** (class-wise & inactive student filters)
+2. **Financial Command Center** (daily inflow, pending dues, and 6 analytics charts)
+3. **9 Free Browser Utilities:** Including our new [School Fee Structure & Installment Planner](https://digitalerp.shop/tools/school-fee-planner.html) and [Fee Receipt Generator](https://digitalerp.shop/tools/school-fee-receipt-generator.html).
+
+---
+
+## 27. LinkedIn Post (School Owners, Accountants & Principals)
+**Title:** Free School Fee Structure & Installment Planner Online (No Signup Required)
+
+Planning next session's fee structure? Calculate **Annual Tuition, Transport, Exam Fees, Sibling Concessions, and Monthly/Quarterly Installments** in seconds for free:
+
+👉 https://digitalerp.shop/tools/school-fee-planner.html
+
+Want automated **WhatsApp Fee Reminders, Sibling Family Ledgers, RFID Attendance & 40+ Marksheets**? Start at https://myzini.digitalerp.shop (₹100 registration fee) or WhatsApp **+91 9241981083**.
