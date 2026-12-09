@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free School Fee Structure &amp; Installment Planner — My Zini ERP</title>
+  <meta name="description" content="Calculate school annual fees, sibling concessions, transport charges &amp; monthly/quarterly installment schedules free online—with instant Print/PDF export.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://digitalerp.shop/tools/school-fee-planner.html">
+  <link rel="icon" type="image/png" href="/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://digitalerp.shop/tools/school-fee-planner.html">
+  <meta property="og:title" content="Free School Fee Structure &amp; Installment Planner — My Zini ERP">
+  <meta property="og:description" content="Free online school fee structure &amp; installment calculator with sibling discount &amp; Print/PDF export.">
+  <meta property="og:image" content="https://digitalerp.shop/icon.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Free School Fee Structure & Installment Planner",
+    "url": "https://digitalerp.shop/tools/school-fee-planner.html",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+  }
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased overflow-x-hidden">
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-50 print:hidden">
+    <div class="container mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <a href="/" class="text-xl font-bold text-slate-900">My Zini <span class="text-blue-600">ERP</span></a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="/" class="hover:text-blue-600">Home</a>
+        <a href="/school-fee-management-software.html" class="hover:text-blue-600">Fee Software</a>
+        <a href="/blogs/" class="hover:text-blue-600">Guides</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Open Live ERP</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 sm:px-6 py-10 max-w-4xl">
+    <div class="text-center mb-8 print:hidden">
+      <span class="inline-block bg-emerald-100 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full uppercase mb-3">Free Finance Tool</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-3">Free School Fee Structure &amp; Installment Planner</h1>
+      <p class="text-slate-600">Plan annual tuition, transport, sibling discounts, and monthly or quarterly fee installments—ready for Print or PDF.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 items-start">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm space-y-3 print:hidden">
+        <input id="fp-school" type="text" value="My Zini Public School" placeholder="School Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <input id="fp-class" type="text" value="Class 6 to 8 (Session 2026-27)" placeholder="Class / Session" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm">
+        <div class="grid grid-cols-2 gap-2">
+          <label class="text-xs text-slate-600">Monthly Tuition (₹)<input id="fp-tuition" type="number" min="0" value="1800" class="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900"></label>
+          <label class="text-xs text-slate-600">Monthly Transport (₹)<input id="fp-trans" type="number" min="0" value="700" class="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900"></label>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <label class="text-xs text-slate-600">Annual / Exam Fee (₹)<input id="fp-annual" type="number" min="0" value="3000" class="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900"></label>
+          <label class="text-xs text-slate-600">Sibling Discount (%)<input id="fp-disc" type="number" min="0" max="100" value="10" class="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900"></label>
+        </div>
+        <label class="block text-xs text-slate-600">Installment Plan
+          <select id="fp-plan" class="mt-1 w-full px-3 py-2 rounded-lg border border-slate-300 text-sm text-slate-900 bg-white">
+            <option value="12">Monthly (12 Installments)</option>
+            <option value="4" selected>Quarterly (4 Installments)</option>
+            <option value="2">Half-Yearly (2 Installments)</option>
+            <option value="1">Annual (1 Lump Sum)</option>
+          </select>
+        </label>
+        <div class="flex gap-2 pt-2">
+          <button onclick="calcFee()" class="flex-1 bg-blue-600 text-white font-semibold py-2.5 rounded-xl hover:bg-blue-700 text-sm">Calculate Plan</button>
+          <button onclick="window.print()" class="bg-slate-800 text-white font-semibold px-5 py-2.5 rounded-xl hover:bg-slate-900 text-sm">Print / PDF</button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border-2 border-slate-800 shadow-lg overflow-hidden text-xs">
+        <div class="bg-slate-900 text-white text-center py-3 px-4">
+          <div id="o-school" class="font-extrabold text-sm tracking-wide">MY ZINI PUBLIC SCHOOL</div>
+          <div id="o-class" class="text-[11px] text-blue-200 mt-0.5">Class 6 to 8 (Session 2026-27) &bull; Fee Structure</div>
+        </div>
+        <div class="p-4 space-y-2.5">
+          <div class="flex justify-between"><span>Gross Annual Fee:</span><strong id="o-gross">₹33,000</strong></div>
+          <div class="flex justify-between text-emerald-700"><span>Sibling Concession Saved:</span><strong id="o-saved">- ₹2,160</strong></div>
+          <div class="flex justify-between text-sm font-extrabold border-t border-slate-200 pt-2"><span>Net Annual Payable:</span><span id="o-net">₹30,840</span></div>
+          <div class="bg-blue-50 border border-blue-200 rounded-xl p-3 text-center mt-2">
+            <div class="text-[11px] text-slate-600 uppercase font-bold">Per Installment Amount</div>
+            <div id="o-inst" class="text-xl font-extrabold text-blue-700 mt-0.5">₹7,710 &times; 4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-blue-50 border border-blue-200 rounded-2xl p-6 text-center mt-10 print:hidden">
+      <h2 class="text-xl font-bold text-slate-900 mb-2">Automate Monthly Fee Billing, Sibling Ledgers &amp; WhatsApp Reminders</h2>
+      <p class="text-sm text-slate-600 mb-4">Track pending dues, apply sibling concessions automatically, and send 1-click WhatsApp fee statements in My Zini Digital ERP.</p>
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="/school-fee-management-software.html" class="inline-block bg-blue-600 text-white font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-700 text-sm">Explore Fee Software &rarr;</a>
+        <a href="/tools/school-fee-receipt-generator.html" class="inline-block bg-white border border-blue-300 text-blue-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-blue-100 text-sm">Free Fee Receipt Generator</a>
+        <a href="/blogs/how-to-use-family-management-myzini-erp.html" class="inline-block bg-white border border-slate-300 text-slate-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-slate-100 text-sm">Sibling Billing Guide</a>
+        <a href="https://myzini.digitalerp.shop" target="_blank" rel="noopener noreferrer" class="inline-block bg-white border border-slate-300 text-slate-700 font-semibold px-6 py-2.5 rounded-xl hover:bg-slate-100 text-sm">Open Live ERP Portal</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-8 text-center text-sm mt-12 print:hidden">
+    <p>&copy; <span id="yr"></span> My Zini Digital ERP &bull; <a href="/" class="hover:text-white">Home</a> &bull; <a href="/blogs/" class="hover:text-white">Guides</a></p>
+  </footer>
+
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    function calcFee() {
+      document.getElementById('o-school').textContent = (document.getElementById('fp-school').value || 'MY ZINI PUBLIC SCHOOL').toUpperCase();
+      document.getElementById('o-class').textContent = (document.getElementById('fp-class').value || 'Fee Structure') + ' • Fee Structure';
+      const tuition = (parseFloat(document.getElementById('fp-tuition').value) || 0) * 12;
+      const trans = (parseFloat(document.getElementById('fp-trans').value) || 0) * 12;
+      const annual = parseFloat(document.getElementById('fp-annual').value) || 0;
+      const discPct = Math.min(100, Math.max(0, parseFloat(document.getElementById('fp-disc').value) || 0));
+      const parts = Math.max(1, parseInt(document.getElementById('fp-plan').value, 10) || 4);
+      const gross = tuition + trans + annual;
+      const saved = Math.round((tuition * discPct) / 100);
+      const net = gross - saved;
+      const perInst = Math.round(net / parts);
+      document.getElementById('o-gross').textContent = '₹' + gross.toLocaleString('en-IN');
+      document.getElementById('o-saved').textContent = '- ₹' + saved.toLocaleString('en-IN');
+      document.getElementById('o-net').textContent = '₹' + net.toLocaleString('en-IN');
+      document.getElementById('o-inst').textContent = `₹${perInst.toLocaleString('en-IN')} × ${parts}`;
+    }
+    calcFee();
+  </script>
+</body>
+</html>
