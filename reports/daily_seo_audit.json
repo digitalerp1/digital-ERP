@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T10:00:32.182184",
-  "total_pages_audited": 56,
+  "generated_at": "2026-12-10T10:00:33.845254",
+  "total_pages_audited": 57,
   "critical_issues": 0,
-  "warnings": 34,
-  "sitemap_urls": 57,
+  "warnings": 28,
+  "sitemap_urls": 58,
   "pages": [
     {
       "file": "cbse-icse-school-erp-software.html",
@@ -111,6 +111,17 @@
       "desc_len": 164,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/school-management-software-madhya-pradesh.html",
+      "json_ld_count": 1,
+      "issues": [],
+      "warnings": []
+    },
+    {
+      "file": "school-management-software-maharashtra.html",
+      "title": "Best School Management Software in Maharashtra \u2014 My Zini ERP",
+      "title_len": 60,
+      "desc_len": 158,
+      "h1_count": 1,
+      "canonical": "https://digitalerp.shop/school-management-software-maharashtra.html",
       "json_ld_count": 1,
       "issues": [],
       "warnings": []
@@ -304,45 +315,36 @@
     },
     {
       "file": "blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Leave Forms aur Student-Staff Chhutti Kaise Manage Karein? | Hinglish Guide",
-      "title_len": 100,
-      "desc_len": 242,
+      "title": "School Leave Forms & Approval Desk \u2014 My Zini ERP",
+      "title_len": 48,
+      "desc_len": 151,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 100 (ideal 30-65)",
-        "Meta description length 242 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-publish-exam-results-myzini-erp.html",
-      "title": "My Zini Digital ERP mein Exam Results aur Marksheets Kaise Publish Karein? | Hinglish Guide",
-      "title_len": 91,
-      "desc_len": 216,
+      "title": "Publish School Exam Results & Marksheets \u2014 My Zini ERP",
+      "title_len": 54,
+      "desc_len": 140,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-publish-exam-results-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 91 (ideal 30-65)",
-        "Meta description length 216 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-record-and-track-school-expenses-myzini-erp.html",
-      "title": "My Zini Digital ERP mein School Expenses aur Daily Kharcha Kaise Track Karein? | Hinglish Guide",
-      "title_len": 95,
-      "desc_len": 234,
+      "title": "School Expense Tracking & Digital Khata \u2014 My Zini ERP",
+      "title_len": 53,
+      "desc_len": 145,
       "h1_count": 1,
       "canonical": "https://digitalerp.shop/blogs/how-to-record-and-track-school-expenses-myzini-erp.html",
       "json_ld_count": 1,
       "issues": [],
-      "warnings": [
-        "Title length 95 (ideal 30-65)",
-        "Meta description length 234 (ideal 120-160)"
-      ]
+      "warnings": []
     },
     {
       "file": "blogs/how-to-take-attendance-and-view-reports-myzini-erp.html",

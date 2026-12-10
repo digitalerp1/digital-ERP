@@ -1,9 +1,9 @@
 # Daily SEO & Tag Audit Report — My Zini Digital ERP
-- **Generated:** 2026-12-09T10:00:32.182184
-- **Pages Audited:** 56
+- **Generated:** 2026-12-10T10:00:33.845254
+- **Pages Audited:** 57
 - **Critical Issues:** 0
-- **Warnings:** 34
-- **Sitemap URLs:** 57
+- **Warnings:** 28
+- **Sitemap URLs:** 58
 
 | Page | Title Len | Desc Len | H1 | JSON-LD | Issues | Warnings |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
@@ -17,6 +17,7 @@
 | `school-management-software-bihar.html` | 70 | 164 | 1 | 1 | OK | - |
 | `school-management-software-delhi.html` | 66 | 162 | 1 | 1 | OK | - |
 | `school-management-software-madhya-pradesh.html` | 63 | 164 | 1 | 1 | OK | - |
+| `school-management-software-maharashtra.html` | 60 | 158 | 1 | 1 | OK | - |
 | `school-management-software-rajasthan.html` | 66 | 167 | 1 | 1 | OK | - |
 | `school-management-software-uttar-pradesh.html` | 67 | 154 | 1 | 1 | OK | - |
 | `school-management-software.html` | 62 | 145 | 1 | 1 | OK | - |
@@ -34,9 +35,9 @@
 | `blogs/how-to-manage-school-transport-routes-myzini-erp.html` | 55 | 137 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-staff-and-salaries-myzini-erp.html` | 54 | 142 | 1 | 1 | OK | - |
 | `blogs/how-to-manage-staff-attendance-myzini-erp.html` | 54 | 147 | 1 | 1 | OK | - |
-| `blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html` | 100 | 242 | 1 | 1 | OK | Title length 100 (ideal 30-65); Meta description length 242 (ideal 120-160) |
-| `blogs/how-to-publish-exam-results-myzini-erp.html` | 91 | 216 | 1 | 1 | OK | Title length 91 (ideal 30-65); Meta description length 216 (ideal 120-160) |
-| `blogs/how-to-record-and-track-school-expenses-myzini-erp.html` | 95 | 234 | 1 | 1 | OK | Title length 95 (ideal 30-65); Meta description length 234 (ideal 120-160) |
+| `blogs/how-to-manage-student-staff-leave-forms-myzini-erp.html` | 48 | 151 | 1 | 1 | OK | - |
+| `blogs/how-to-publish-exam-results-myzini-erp.html` | 54 | 140 | 1 | 1 | OK | - |
+| `blogs/how-to-record-and-track-school-expenses-myzini-erp.html` | 53 | 145 | 1 | 1 | OK | - |
 | `blogs/how-to-take-attendance-and-view-reports-myzini-erp.html` | 98 | 247 | 1 | 1 | OK | Title length 98 (ideal 30-65); Meta description length 247 (ideal 120-160) |
 | `blogs/how-to-track-student-dues-list-myzini-erp.html` | 94 | 220 | 1 | 1 | OK | Title length 94 (ideal 30-65); Meta description length 220 (ideal 120-160) |
 | `blogs/how-to-use-data-center-backup-export-myzini-erp.html` | 118 | 290 | 1 | 1 | OK | Title length 118 (ideal 30-65); Meta description length 290 (ideal 120-160) |
