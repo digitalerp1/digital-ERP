@@ -385,3 +385,45 @@ Planning next session's fee structure? Calculate **Annual Tuition, Transport, Ex
 👉 https://digitalerp.shop/tools/school-fee-planner.html
 
 Want automated **WhatsApp Fee Reminders, Sibling Family Ledgers, RFID Attendance & 40+ Marksheets**? Start at https://myzini.digitalerp.shop (₹100 registration fee) or WhatsApp **+91 9241981083**.
+
+---
+
+# Fresh Syndication Pack — 2026-12-10 (02:00 PM IST)
+
+## 28. Dev.to / Hashnode Technical Article (RFID Polling & RLS Data Vault)
+**Title:** Integrating Hardware RFID Card Attendance Polling with RLS-Secured JSON/CSV School Backups
+**Canonical URL:** `https://digitalerp.shop/blogs/how-to-use-rfid-cards-for-students-myzini-erp.html`
+**Tags:** `webdev`, `iot`, `edtech`, `postgresql`
+
+### Body:
+Schools adopting RFID smart-card attendance need reliable hardware polling (`MACHINE SS TOKEN`, IP fetch, auto-scanned card assignment) paired with rock-solid data portability. Inside **My Zini Digital ERP** (`https://digitalerp.shop`), we connected:
+- **[Assigned RFID Cards (/assigned-rfid-cards)](https://digitalerp.shop/blogs/how-to-use-rfid-cards-for-students-myzini-erp.html):** Instant student & staff entry/exit logging with WhatsApp parent notifications.
+- **[Data Center VAULT (/data-center)](https://digitalerp.shop/blogs/how-to-use-data-center-backup-export-myzini-erp.html):** 100% RLS-secured PostgreSQL exports across 8 core datasets (JSON/CSV/XLSX) + bulk import templates.
+
+Explore the [RFID School Attendance System](https://digitalerp.shop/school-attendance-rfid-software.html) or watch our [3-Minute Demo](https://digitalerp.shop/videos/myzini-demo.html).
+
+---
+
+## 29. Medium Educational Guide (Maharashtra Schools)
+**Title:** How SSC, HSC, CBSE & ICSE Schools in Maharashtra (Mumbai, Pune, Nagpur, Nashik) Automate Fees & Attendance
+**Canonical URL:** `https://digitalerp.shop/school-management-software-maharashtra.html`
+**Tags:** `Maharashtra`, `EdTech`, `School Management`, `CBSE`, `India`
+
+### Body:
+Managing fee installments, sibling concessions, and daily attendance across hundreds of students in Mumbai, Pune, Nagpur, Nashik, and Thane doesn't require expensive enterprise software.
+
+With [My Zini School Management Software in Maharashtra](https://digitalerp.shop/school-management-software-maharashtra.html), schools get:
+1. **Automated Fee Collection & WhatsApp Alerts** (`https://digitalerp.shop/school-fee-management-software.html`)
+2. **RFID Attendance & 40+ Official Marksheet Templates** (`https://digitalerp.shop/cbse-icse-school-erp-software.html`)
+3. **9 Free Online School Tools:** Including our [Fee Structure & Installment Planner](https://digitalerp.shop/tools/school-fee-planner.html) and [Marksheet Maker](https://digitalerp.shop/tools/school-marksheet-maker.html).
+
+---
+
+## 30. LinkedIn Post (Maharashtra Principals & Coaching Founders)
+**Title:** Cloud School & Coaching ERP for Maharashtra (Mumbai, Pune, Nagpur, Nashik, Thane)
+
+Running an SSC/HSC, CBSE, or ICSE school in Maharashtra? Digitize admissions, **RFID attendance, WhatsApp fee reminders, 40+ marksheets & 17+ admit card styles** starting at just a **₹100 registration fee**:
+
+👉 https://digitalerp.shop/school-management-software-maharashtra.html
+👉 **9 Free School Tools:** https://digitalerp.shop/tools/
+👉 **WhatsApp Demo:** +91 9241981083 | https://myzini.digitalerp.shop
