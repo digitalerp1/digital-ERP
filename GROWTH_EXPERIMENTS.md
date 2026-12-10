@@ -14,6 +14,7 @@
    - [x] School Report Card & Marksheet Maker (`tools/school-marksheet-maker.html`)
    - [x] School Leaving & Character Certificate Maker (`tools/character-certificate-generator.html`)
    - [x] School Fee Structure & Installment Planner (`tools/school-fee-planner.html`)
+   - [ ] School Scholarship & Concession Calculator (`tools/school-scholarship-calculator.html`)
 2. **Programmatic Regional & Board SEO Pages:**
    - [x] School Management Software in Bihar & Patna (`school-management-software-bihar.html`)
    - [x] School Management Software in Uttar Pradesh (`school-management-software-uttar-pradesh.html`)
@@ -21,7 +22,8 @@
    - [x] CBSE & ICSE School ERP Software (`cbse-icse-school-erp-software.html`)
    - [x] School Management Software in Rajasthan (`school-management-software-rajasthan.html`)
    - [x] School Management Software in Madhya Pradesh (`school-management-software-madhya-pradesh.html`)
-   - [ ] School Management Software in Maharashtra (`school-management-software-maharashtra.html`)
+   - [x] School Management Software in Maharashtra (`school-management-software-maharashtra.html`)
+   - [ ] School Management Software in Gujarat (`school-management-software-gujarat.html`)
 3. **Conversion & Internal Linking Optimization:**
    - [ ] Cross-link every blog post to `/tools/` calculators and commercial landing pages.
    - [ ] Regenerate `rss.xml` and `sitemap.xml` after every new page.
@@ -42,3 +44,4 @@
 | 2026-12-07 08:00 | Launched Free School Character Certificate Generator | `tools/character-certificate-generator.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
 | 2026-12-08 08:00 | Launched Madhya Pradesh Regional SEO Page + Synced Sitemap | `school-management-software-madhya-pradesh.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
 | 2026-12-09 08:00 | Launched Free School Fee Structure & Installment Planner | `tools/school-fee-planner.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
+| 2026-12-10 08:00 | Launched Maharashtra Regional SEO Page + Synced Sitemap | `school-management-software-maharashtra.html`, `sitemap.xml`, `llms.txt` | Deployed & Verified |
